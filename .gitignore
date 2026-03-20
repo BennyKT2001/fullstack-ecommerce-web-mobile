@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# env files
+.env
+.env.*
+
+# logs
+*.log
+
+# builds
+dist/
+build/
+
+# OS files
+.DS_Store
+
+# React Native
+android/
+ios/
+
+# misc
+.vscode/
