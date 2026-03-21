@@ -1,0 +1,21 @@
+import { lazy } from "react";
+    // import Login from "../../views/auth/Login";
+    // import Register from "../../views/auth/Register";
+
+    //! This is for lazy loading the components, it will load the component only when it is needed, this will improve the performance of the application. and also it will reduce the initial load time of the application, because the components will be loaded only when they are needed.
+const Login = lazy(() => import('../../views/auth/Login'));
+const Register = lazy(() => import('../../views/auth/Register'));
+
+const publicRoutes = [
+    {
+        path: '/login',
+        element: <Login />,
+    },
+    {
+        path: '/register',
+        element: <Register />,
+    }
+];
+
+
+export default publicRoutes;

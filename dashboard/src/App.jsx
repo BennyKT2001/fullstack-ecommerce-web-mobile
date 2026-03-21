@@ -1,9 +1,9 @@
-import React from 'react'
+import React, { useState } from 'react'
+import Router from './router/Router'
 
 const App = () => {
-  return (
-    <div class="text-3xl font-bold underline">Hello World</div>
-  )
+  const [ allRoutes, setAllRoutes] = useState([])
+  return <Router allRoutes={allRoutes} />
 }
 
 export default App
