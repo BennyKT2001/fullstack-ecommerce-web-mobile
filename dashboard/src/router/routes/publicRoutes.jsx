@@ -22,3 +22,5 @@ const publicRoutes = [
 
 
 export default publicRoutes;
+
+//! These are the public routes, these routes can be accessed by anyone, even if they are not authenticated. these routes are used for login and registration.
