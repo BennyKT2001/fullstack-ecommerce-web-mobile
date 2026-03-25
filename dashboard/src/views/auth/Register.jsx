@@ -3,66 +3,126 @@ import { Link } from 'react-router-dom'
 
 const Register = () => {
   return (
-    <div className='min-w-screen min-h-screen bg-[#cdcae9] flex justify-center items-center'>
-        <div className='w-[350px] text-[#ffffff] p-2'>
-          <div className='bg-[#6f68d1] p-4 rounded-md'>
-            <h2 className='text-xl mb-3 font-bold text-[#ffffff]'>
-              Welcome To BennyCart
-            </h2>
-            <p className='text-sm mb-3 text-[#ffffff]'>
-              Please enter your details to create an account.
-            </p>
+    <div className="min-h-screen flex items-center justify-center bg-[#e9e7f7] px-4">
 
-            <form className='flex flex-col gap-3'>
-              <div className='flex flex-col w-full gap-1 mb-3'>
-                <label htmlFor="name" className='text-sm text-[#ffffff]'>Name</label>
-                <input type="text" id='name' className='px-3 py-2 outline-none rounded-md border border-slate-700 bg-transparent' placeholder='Enter your name' required />
-              </div>
+      <div className="w-full max-w-md bg-white rounded-xl shadow-md p-6">
 
-              <div className='flex flex-col w-full gap-1 mb-3'>
-                <label htmlFor="email" className='text-sm text-[#ffffff]'>Email</label>
-                <input type="email" id='email' className='px-3 py-2 outline-none rounded-md border border-slate-700 bg-transparent' placeholder='Enter your email' required />
-              </div>
+        {/* Logo / Title */}
+        <div className="mb-6">
+          <h1 className="text-lg font-semibold flex items-center gap-2 text-gray-700">
+            🛍️ BennyCart
+          </h1>
+        </div>
 
-              <div className='flex flex-col w-full gap-1 mb-3'>
-                <label htmlFor="password" className='text-sm text-[#ffffff]'>Password</label>
-                <input type="password" id='password' className='px-3 py-2 outline-none rounded-md border border-slate-700 bg-transparent' placeholder='Enter your password' required />
-              </div>
+        {/* Heading */}
+        <h2 className="text-2xl font-bold text-gray-800 mb-2">
+          Welcome To BennyCart
+        </h2>
+        <p className="text-sm text-gray-500 mb-6">
+          Please enter your details to create an account.
+        </p>
 
-              <div className='flex items-center w-full gap-3 mb-3'>
-                <input type="checkbox" name='checkbox' id='checkbox'  className='w-4 h-4 accent-[#ffffff] overflow-hidden border border-gray-300 focus:ring-blue-500' required />
-                <label htmlFor="checkbox" className='text-sm text-[#ffffff]'>
-                  I agree to the <a href="/terms" className='text-[#ffffff] font-bold'>Terms & Conditions</a>
-                </label>
-              </div>
+        {/* Form */}
+        <form className="space-y-4">
 
-              <button type='submit' className='w-full bg-slate-800 text-white py-2 rounded-md font-bold transition hover:shadow-blue-300 hover:shadow-lg px-7 mb-3'>
-                Register
-              </button>
+          {/* Full Name */}
+          <div>
+            <label className="text-xs font-semibold text-gray-500">
+              FULL NAME
+            </label>
+            <input
+              type="text"
+              placeholder="Enter your name"
+              className="w-full mt-1 px-4 py-3 rounded-md bg-gray-100 outline-none focus:ring-2 focus:ring-indigo-400"
+            />
+          </div>
 
-              <div>
-                <p className='text-sm text-center text-[#ffffff]'>Or register with</p>
-                <div className='flex items-center justify-center gap-3 mt-2'>
-                  <button className='flex items-center gap-2 border border-slate-700 rounded-md px-3 py-2 transition hover:shadow-blue-300 hover:shadow-lg'>
-                    <img src="Google.png" alt="Google" className='w-5 h-5' />
-                  </button>
-                  <button className='flex items-center gap-2 border border-slate-700 rounded-md px-3 py-2 transition hover:shadow-blue-300 hover:shadow-lg'>
-                    <img src="/assets/facebook.png" alt="Facebook" className='w-5 h-5' />
-                    Facebook
-                  </button>
-                </div>
-              </div>
+          {/* Email */}
+          <div>
+            <label className="text-xs font-semibold text-gray-500">
+              EMAIL ADDRESS
+            </label>
+            <input
+              type="email"
+              placeholder="email@example.com"
+              className="w-full mt-1 px-4 py-3 rounded-md bg-gray-100 outline-none focus:ring-2 focus:ring-indigo-400"
+            />
+          </div>
 
-              <div className='flex items-center mb-3 gap-3 justify-center'>
-                <p className='text-sm text-center text-[#ffffff] mt-3'>
-                  Already have an account? <Link to='/login' className='text-[#ffffff] font-bold underline'>Sign in here</Link>
-                </p>
-              </div>
+          {/* Password */}
+          <div>
+            <label className="text-xs font-semibold text-gray-500">
+              PASSWORD
+            </label>
+            <input
+              type="password"
+              placeholder="••••••••"
+              className="w-full mt-1 px-4 py-3 rounded-md bg-gray-100 outline-none focus:ring-2 focus:ring-indigo-400"
+            />
+          </div>
 
-            </form>
+          {/* Checkbox */}
+          <div className="flex items-center gap-2 text-sm text-gray-600">
+            <input type="checkbox" className="accent-indigo-600" />
+            <span>
+              I agree to the{" "}
+              <a href="#" className="text-indigo-600 font-medium">
+                Terms & Conditions
+              </a>
+            </span>
+          </div>
 
+          {/* Button */}
+          <button
+            type="submit"
+            className="w-full py-3 rounded-md text-white font-semibold 
+            bg-gradient-to-br from-indigo-600 to-indigo-700 
+            hover:opacity-90 transition"
+          >
+            Register
+          </button>
+
+          {/* Divider */}
+          <div className="flex items-center gap-3 my-4">
+            <div className="flex-1 h-px bg-gray-300"></div>
+            <span className="text-gray-400 text-sm">OR</span>
+            <div className="flex-1 h-px bg-gray-300"></div>
+          </div>
+
+          {/* Social Button */}
+          <button
+            type="button"
+            className="w-full flex items-center justify-center gap-2 bg-gray-200 py-3 rounded-md text-gray-700 font-medium hover:bg-gray-300 transition"
+          >
+            <img
+              src="/assets/facebook.png"
+              alt="facebook"
+              className="w-5 h-5"
+            />
+            Or register with Facebook
+          </button>
+
+          {/* Login Link */}
+          <p className="text-center text-sm text-gray-600 mt-4">
+            Already have an account?{" "}
+            <Link to="/login" className="text-indigo-600 font-medium">
+              Login here
+            </Link>
+          </p>
+
+        </form>
+
+        {/* Footer */}
+        <div className="text-center text-xs text-gray-400 mt-8 space-y-2">
+          <p>© 2024 BennyCart Atelier. All rights reserved.</p>
+          <div className="flex justify-center gap-4">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Help Center</a>
           </div>
         </div>
+
+      </div>
     </div>
   )
 }
