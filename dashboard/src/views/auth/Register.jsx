@@ -44,62 +44,46 @@ const Register = () => {
 
             {/* FULL NAME */}
             <div className="relative">
-              <input
-                type="text"
-                required
-                className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200"
-                placeholder=" "
+              <input type="text" required
+                className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=" "
               />
               <label className="absolute left-4 top-2 text-xs text-gray-500 transition-all
-                peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm
-                peer-focus:top-2 peer-focus:text-xs">
+                peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm peer-focus:top-2 peer-focus:text-xs">
                 Full Name
               </label>
             </div>
 
             {/* EMAIL */}
             <div className="relative">
-              <input
-                type="email"
-                required
-                className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200"
-                placeholder=" "
+              <input type="email" required
+                className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=" "
               />
               <label className="absolute left-4 top-2 text-xs text-gray-500 transition-all
-                peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm
-                peer-focus:top-2 peer-focus:text-xs">
+                peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm peer-focus:top-2 peer-focus:text-xs">
                 Email Address
               </label>
             </div>
 
             {/* PHONE NUMBER */}
             <div className="relative">
-              <input
-                type="tel"
-                required
-                className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200"
-                placeholder=" "
+              <input type="tel" required
+                className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=" "
               />
               <label className="absolute left-4 top-2 text-xs text-gray-500 transition-all
-                peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm
-                peer-focus:top-2 peer-focus:text-xs">
+                peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm peer-focus:top-2 peer-focus:text-xs">
                 Phone Number
               </label>
             </div>
 
             {/* PASSWORD */}
             <div className="relative">
-              <input
-                type={showPassword ? "text" : "password"}
-                required
-                className="peer w-full h-12 px-4 pt-4 pr-10 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200"
-                placeholder=""
+              <input type={showPassword ? "text" : "password"} required
+                className="peer w-full h-12 px-4 pt-4 pr-10 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=""
               />
 
               {/* FLOAT LABEL */}
               <label className="absolute left-4 top-2 text-xs text-gray-500 transition-all
-                peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm
-                peer-focus:top-2 peer-focus:text-xs">
+                peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm peer-focus:top-2 peer-focus:text-xs">
                 Password
               </label>
 
@@ -125,11 +109,10 @@ const Register = () => {
             </div>
 
             {/* BUTTON */}
-            <button
-              type="submit"
+            <button type="submit"
               className="w-full h-12 rounded-xl text-white font-bold 
               bg-gradient-to-r from-indigo-700 to-indigo-600 
-              shadow-lg hover:opacity-95 active:scale-95 transition"
+              hover: shadow-lg hover:opacity-95 active:scale-95 transition"
             >
               Register
             </button>
@@ -142,8 +125,7 @@ const Register = () => {
             </div>
 
             {/* FACEBOOK */}
-            <button
-              type="button"
+            <button type="button"
               className="w-full h-12 flex items-center justify-center gap-3 
               bg-gray-100 hover:bg-gray-200 rounded-xl transition"
             >
