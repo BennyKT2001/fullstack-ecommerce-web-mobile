@@ -145,22 +145,22 @@ const Register = () => {
               </span>
             </button>
 
-          </form>
+            {/* LOGIN */}
+            <p className="text-center text-sm text-gray-500 mt-6">
+              Already have an account?{" "}
+              <Link to="/login" className="text-indigo-600 font-semibold hover:underline">
+                Login here
+              </Link>
+            </p>
 
-          {/* LOGIN */}
-          <p className="text-center text-sm text-gray-500 mt-6">
-            Already have an account?{" "}
-            <Link to="/login" className="text-indigo-600 font-semibold hover:underline">
-              Login here
-            </Link>
-          </p>
+          </form>
 
         </div>
       </main>
 
       {/* FOOTER */}
       <footer className="text-center text-xs text-gray-400 py-6">
-        &copy; {currentYear} BennyCart Atelier. All rights reserved | Built by{" "}
+        &copy; {currentYear} BennyCart Atelier. All rights reserved | Built and Designed by{" "}
         <a href={socialLinks.designedBy} target="_blank" rel="noopener noreferrer" className="text-indigo-600 font-medium hover:underline">
           Benny Kitwa
         </a>
