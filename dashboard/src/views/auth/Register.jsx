@@ -147,7 +147,7 @@ const Register = () => {
 
             {/* LOGIN */}
             <p className="text-center text-sm text-gray-500 mt-6">
-              Already have an account?{" "}
+              Already have an account ?{" "}
               <Link to="/login" className="text-indigo-600 font-semibold hover:underline">
                 Login here
               </Link>
