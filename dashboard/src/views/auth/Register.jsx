@@ -124,26 +124,42 @@ const Register = () => {
               <div className="flex-1 h-px bg-gray-200"></div>
             </div>
 
-            {/* FACEBOOK */}
-            <button type="button"
-              className="w-full h-12 flex items-center justify-center gap-3 
-              bg-gray-100 hover:bg-gray-200 rounded-xl transition"
-            >
-              <svg className="w-5 h-5 text-gray-600" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 
-                5.373-12 12c0 5.99 4.388 10.954 
-                10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 
-                1.792-4.669 4.533-4.669 1.312 0 
-                2.686.235 2.686.235v2.953H15.83c-1.491 
-                0-1.956.925-1.956 1.874v2.25h3.328l-.532 
-                3.47h-2.796v8.385C19.612 23.027 
-                24 18.062 24 12.073z"/>
-              </svg>
+            <div className="grid grid-cols-2 gap-3">
+  
+              {/* FACEBOOK */}
+              <button
+                type="button"
+                className="h-12 flex items-center justify-center gap-2 
+                bg-gray-100 hover:bg-gray-200 rounded-xl transition"
+              >
+                <svg className="w-5 h-5 text-gray-600" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 
+                  5.373-12 12c0 5.99 4.388 10.954 
+                  10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 
+                  1.792-4.669 4.533-4.669 1.312 0 
+                  2.686.235 2.686.235v2.953H15.83c-1.491 
+                  0-1.956.925-1.956 1.874v2.25h3.328l-.532 
+                  3.47h-2.796v8.385C19.612 23.027 
+                  24 18.062 24 12.073z"/>
+                </svg>
+                <span className="text-sm font-semibold text-gray-600">Facebook</span>
+              </button>
 
-              <span className="text-sm font-semibold text-gray-600">
-                Or register with Facebook
-              </span>
-            </button>
+              {/* GOOGLE */}
+              <button type="button"
+                className="h-12 flex items-center justify-center gap-2 
+                bg-gray-100 hover:bg-gray-200 rounded-xl transition"
+              >
+                <svg className="w-5 h-5" viewBox="0 0 48 48">
+                  <path fill="#EA4335" d="M24 9.5c3.54 0 6.01 1.53 7.39 2.82l5.46-5.32C33.64 3.99 29.27 2 24 2 14.98 2 7.26 7.94 4.28 16.26l6.64 5.16C12.49 14.36 17.74 9.5 24 9.5z"/>
+                  <path fill="#4285F4" d="M46.1 24.55c0-1.64-.15-3.21-.43-4.73H24v9h12.5c-.54 2.9-2.2 5.36-4.7 7.02l7.18 5.59C43.98 37.39 46.1 31.53 46.1 24.55z"/>
+                  <path fill="#FBBC05" d="M10.92 28.42A14.5 14.5 0 019.5 24c0-1.54.27-3.03.76-4.42l-6.64-5.16A23.94 23.94 0 002 24c0 3.87.93 7.52 2.62 10.58l6.3-6.16z"/>
+                  <path fill="#34A853" d="M24 46c6.48 0 11.92-2.13 15.9-5.78l-7.18-5.59c-2 1.35-4.56 2.15-8.72 2.15-6.26 0-11.51-4.86-13.08-11.92l-6.3 6.16C7.26 40.06 14.98 46 24 46z"/>
+                </svg>
+                <span className="text-sm font-semibold text-gray-600">Google</span>
+                </button>
+
+            </div>
 
             {/* LOGIN */}
             <p className="text-center text-sm text-gray-500 mt-6">
