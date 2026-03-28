@@ -114,7 +114,7 @@ const Register = () => {
               bg-gradient-to-r from-indigo-700 to-indigo-600 
               hover: shadow-lg hover:opacity-95 active:scale-95 transition"
             >
-              Register
+              Sign Up
             </button>
 
             {/* DIVIDER */}
@@ -165,7 +165,7 @@ const Register = () => {
             <p className="text-center text-sm text-gray-500 mt-6">
               Already have an account ?{" "}
               <Link to="/login" className="text-indigo-600 font-semibold hover:underline">
-                Login here
+                Sign In
               </Link>
             </p>
 

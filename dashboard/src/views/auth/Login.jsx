@@ -35,7 +35,7 @@ const Login = () => {
               Welcome To BennyCart
             </h2>
             <p className="text-sm text-gray-500">
-              Please enter your details to log into your account.
+              Please Sign In your account.
             </p>
           </div>
 
@@ -93,7 +93,7 @@ const Login = () => {
               bg-gradient-to-r from-indigo-700 to-indigo-600 
               hover: shadow-lg hover:opacity-95 active:scale-95 transition"
             >
-              Login
+              Sign In
             </button>
 
             {/* DIVIDER */}
@@ -144,7 +144,7 @@ const Login = () => {
             <p className="text-center text-sm text-gray-500 mt-6">
               Don't have an account ?{" "}
               <Link to="/register" className="text-indigo-600 font-semibold hover:underline">
-                Register here
+                Sign Up
               </Link>
             </p>
 
