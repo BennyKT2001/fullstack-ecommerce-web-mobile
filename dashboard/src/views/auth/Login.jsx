@@ -157,7 +157,7 @@ const Login = () => {
       <footer className="text-center text-xs text-gray-400 py-6">
         &copy; {currentYear} BennyCart Atelier. All rights reserved | Built and Designed by{" "}
         <a href={socialLinks.designedBy} target="_blank" rel="noopener noreferrer" className="text-indigo-600 font-medium hover:underline">
-          Benny Kitwa
+          Benny Kitwa K
         </a>
         <div className="flex justify-center mt-2 gap-4">
           <a href={socialLinks.linkedIn} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-gray-600 transition">
