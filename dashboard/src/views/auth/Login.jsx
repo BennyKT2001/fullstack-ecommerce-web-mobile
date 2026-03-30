@@ -15,6 +15,24 @@ const Login = () => {
     designedBy: "https://benny-dev.vercel.app/",
   }
 
+  const [state, setState] = useState({
+    email: "",
+    password: "",
+  })
+
+  const inputHandler = (e) => {
+    setState({
+      ...state,
+      [e.target.name]: e.target.value,
+    })
+  }
+
+  const submitHandler = (e) => {
+    e.preventDefault()
+    console.log("Form submitted with data:", state)
+    alert("Form submitted successfully!")
+  }
+
   return (
     <div className="min-h-screen bg-[#fbf8ff] flex flex-col">
 
@@ -40,11 +58,11 @@ const Login = () => {
           </div>
 
           {/* FORM */}
-          <form className="space-y-6 bg-white p-6 rounded-xl shadow-sm">
+          <form onSubmit={submitHandler} className="space-y-6 bg-white p-6 rounded-xl shadow-sm">
 
             {/* EMAIL */}
             <div className="relative">
-              <input type="email" required
+              <input onChange={inputHandler} value={state.email} type="email" required
                 className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=" " name='email' id='email'
               />
               <label htmlFor='email' className="absolute left-4 top-2 text-xs text-gray-500 transition-all
@@ -55,7 +73,7 @@ const Login = () => {
 
             {/* PASSWORD */}
             <div className="relative">
-              <input type={showPassword ? "text" : "password"} required name='password' id='password'
+              <input onChange={inputHandler} value={state.password} type={showPassword ? "text" : "password"} required name='password' id='password'
                 className="peer w-full h-12 px-4 pt-4 pr-10 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=""
               />
 
