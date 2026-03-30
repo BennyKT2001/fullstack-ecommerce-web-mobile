@@ -5,6 +5,37 @@ import { FaLinkedin, FaGithub, FaTwitter, FaInstagram } from 'react-icons/fa'
 const Register = () => {
   const [showPassword, setShowPassword] = useState(false)
 
+  // Defining state for form fields
+  const [state, setState] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    password: "",
+  })
+
+  // Function to handle form input changes
+  const inputHandler = (e) => {
+    setState({
+      ...state,
+      [e.target.name]: e.target.value, // This will update the specific field in the state based on the input's name attribute.
+    })
+  }
+
+  // function to handle form submission
+  const submitHandler = (e) => {
+    e.preventDefault() // This prevents the default form submission behavior which would cause a page reload.
+
+    //! The form validation will perform logic to handle registration and login (with email format, password strength, etc.) to send the form data to the backend server.
+    // Check if any of the form fields are empty
+    if (state.name === "" || state.email === "" || state.phone === "" || state.password === "") {
+      alert("Please fill in all the fields")
+      return
+    }
+    
+    console.log("Form submitted with data:", state)
+    alert("Form submitted successfully!")
+  }
+
   const currentYear = new Date().getFullYear() // This will dynamically update the year in the footer.
 
   const socialLinks = {
@@ -40,11 +71,11 @@ const Register = () => {
           </div>
 
           {/* FORM */}
-          <form className="space-y-6 bg-white p-6 rounded-xl shadow-sm">
+          <form onSubmit={submitHandler} className="space-y-6 bg-white p-6 rounded-xl shadow-sm">
 
             {/* FULL NAME */}
             <div className="relative">
-              <input type="text" required
+              <input onChange={inputHandler} value={state.name} type="text" required
                 className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=" " name='name' id='name'
               />
               <label htmlFor='name' className="absolute left-4 top-2 text-xs text-gray-500 transition-all
@@ -55,7 +86,7 @@ const Register = () => {
 
             {/* EMAIL */}
             <div className="relative">
-              <input type="email" required
+              <input onChange={inputHandler} value={state.email} type="email" required
                 className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=" " name='email' id='email'
               />
               <label htmlFor='email' className="absolute left-4 top-2 text-xs text-gray-500 transition-all
@@ -66,7 +97,7 @@ const Register = () => {
 
             {/* PHONE NUMBER */}
             <div className="relative">
-              <input type="tel" required
+              <input onChange={inputHandler} value={state.phone} type="tel" required
                 className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=" " name='phone' id='phone'
               />
               <label htmlFor='phone' className="absolute left-4 top-2 text-xs text-gray-500 transition-all
@@ -77,7 +108,7 @@ const Register = () => {
 
             {/* PASSWORD */}
             <div className="relative">
-              <input type={showPassword ? "text" : "password"} required name='password' id='password'
+              <input onChange={inputHandler} value={state.password} type={showPassword ? "text" : "password"} required name='password' id='password'
                 className="peer w-full h-12 px-4 pt-4 pr-10 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=""
               />
 
