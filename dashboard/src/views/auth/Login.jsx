@@ -45,9 +45,9 @@ const Login = () => {
             {/* EMAIL */}
             <div className="relative">
               <input type="email" required
-                className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=" "
+                className="peer w-full h-12 px-4 pt-4 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=" " name='email' id='email'
               />
-              <label className="absolute left-4 top-2 text-xs text-gray-500 transition-all
+              <label htmlFor='email' className="absolute left-4 top-2 text-xs text-gray-500 transition-all
                 peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm peer-focus:top-2 peer-focus:text-xs">
                 Email Address
               </label>
@@ -55,12 +55,12 @@ const Login = () => {
 
             {/* PASSWORD */}
             <div className="relative">
-              <input type={showPassword ? "text" : "password"} required
+              <input type={showPassword ? "text" : "password"} required name='password' id='password'
                 className="peer w-full h-12 px-4 pt-4 pr-10 bg-gray-100 rounded-xl outline-none focus:ring-2 focus:ring-indigo-200" placeholder=""
               />
 
               {/* FLOAT LABEL */}
-              <label className="absolute left-4 top-2 text-xs text-gray-500 transition-all
+              <label htmlFor='password' className="absolute left-4 top-2 text-xs text-gray-500 transition-all
                 peer-placeholder-shown:top-3.5 peer-placeholder-shown:text-sm peer-focus:top-2 peer-focus:text-xs">
                 Password
               </label>
