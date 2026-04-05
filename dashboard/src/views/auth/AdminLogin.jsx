@@ -1,6 +1,8 @@
 import React, { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { FaLinkedin, FaGithub, FaTwitter, FaInstagram } from 'react-icons/fa'
+import { useDispatch } from 'react-redux'
+import { admin_login } from '../../store/Reducers/authReducer'
 
 const AdminLogin = () => {
   const [showPassword, setShowPassword] = useState(false)
@@ -14,6 +16,9 @@ const AdminLogin = () => {
     instagram: "https://www.instagram.com/benedict.kitwa/",
     designedBy: "https://benny-dev.vercel.app/",
   }
+
+  //! This will be the login page for the admin. It will contain a form that will be used to login the admin. It will also contain a link to the registration page for the admin. The form will have two input fields, one for the email and one for the password. The form will also have a submit button that will be used to submit the form. When the form is submitted, it will dispatch the admin_login action that will be handled by the authReducer. The admin_login action will make a request to the backend to login the admin. If the login is successful, it will return the user information and set the isAuthenticated state to true. If the login is unsuccessful, it will return an error message and set the isAuthenticated state to false.
+  const dispatch = useDispatch()
 
   const [state, setState] = useState({
     email: "",
@@ -29,7 +34,8 @@ const AdminLogin = () => {
 
   const submitHandler = (e) => {
     e.preventDefault()
-    console.log("Form submitted with data:", state)
+    dispatch(admin_login(state))
+    // console.log("Form submitted with data:", state)
     alert("Form submitted successfully!")
   }
 
