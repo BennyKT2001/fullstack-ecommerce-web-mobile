@@ -12,8 +12,8 @@ export const admin_login = createAsyncThunk(
             console.log(data);
             return data;
         } catch (error) {
-            // console.log(error);
-            // return isRejectedWithValue(error.response.data);
+            console.log(error);
+            return isRejectedWithValue(error.response.data);
         }
     }
 )
