@@ -4,7 +4,7 @@
   "description": "A scalable full-stack e-commerce platform built using the MERN stack with a monorepo architecture. It includes a customer-facing web app, an admin dashboard, and a React Native mobile app, all connected to a centralised Node.js / Express API with MongoDB.",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "server": "nodemon server.js"
   },
   "author": "Benny Kitwa",
   "license": "ISC",
