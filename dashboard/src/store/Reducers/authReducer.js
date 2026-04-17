@@ -1,4 +1,4 @@
-import { createAsyncThunk, createSlice, isRejectedWithValue } from "@reduxjs/toolkit";
+import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
 import api from "../../api/api";
 
 export const admin_login = createAsyncThunk(
@@ -12,8 +12,7 @@ export const admin_login = createAsyncThunk(
             console.log(data);
             return data;
         } catch (error) {
-            console.log(error);
-            return isRejectedWithValue(error.response.data);
+            console.log(error.response?.data);
         }
     }
 )
