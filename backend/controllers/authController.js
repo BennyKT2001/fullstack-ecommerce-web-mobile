@@ -1,5 +1,7 @@
 import Admin from "../models/adminModel.js";
+import generateToken from "../utils/generateToken.js";
 import { responseReturn } from "../utils/response.js";
+import bcrypt from "bcrypt";
 
 class authController {
     admin_login = async (req, res) => {
@@ -9,7 +11,24 @@ class authController {
             // console.log(admin);
 
             if (admin) {
-                
+                const isPasswordMatch = await bcrypt.compare(password, admin.password);
+                    // console.log(isPasswordMatch);
+                    if (isPasswordMatch) {
+                        const token = await generateToken({
+                            id: admin.id,
+                            role: admin.role
+                        })
+                        res.cookie('accessToken', token, {
+                            httpOnly: true,
+                            secure: process.env.NODE_ENV === 'production', //! This ensures that the cookie is only sent over HTTPS in production, enhancing security.
+                            sameSite: 'strict', //! This helps prevent CSRF attacks by ensuring the cookie is only sent in requests originating from the same site.
+                            maxAge: 3600000 //! This sets the cookie to expire after 1 hour (3600000 milliseconds).
+                        });
+                        responseReturn(res, 200, { message: '✅ Admin login successful', token });
+                        
+                    } else {
+                        responseReturn(res, 401, { Error: '❌ Invalid password' });
+                    }
             } else {
                 responseReturn(res, 404, { Error: '❌ Email not found' });
             }
