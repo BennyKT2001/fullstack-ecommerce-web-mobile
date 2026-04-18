@@ -3,16 +3,17 @@ import api from "../../api/api";
 
 export const admin_login = createAsyncThunk(
     "auth/admin_login",
-    async (info) => {
+    async (info, { rejectWithValue, fulfillWithValue }) => {
         console.log(info);
         try {
             const { data } = await api.post("/admin_login", info, {
                 withCredentials: true,
             });
             console.log(data);
-            return data;
+            return fulfillWithValue(data);
         } catch (error) {
-            console.log(error.response?.data);
+            // console.log(error.response?.data);
+            return rejectWithValue(error.response?.data);
         }
     }
 )
@@ -29,8 +30,16 @@ export const authReducer = createSlice({
     reducers: {
         
     },
-    extraReducers: () => {
-
+    extraReducers: (builder) => {
+        builder
+        .addCase(admin_login.pending, (state, { payload }) => {
+            state.loader = true;
+        })
+        .addCase(admin_login.rejected, (state, { payload }) => {
+            state.loader = false;
+            state.errorMessage = payload.error;
+            state.isAuthenticated = false;
+        })
     }
 });
 

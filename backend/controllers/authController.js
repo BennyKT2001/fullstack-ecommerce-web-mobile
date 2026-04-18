@@ -27,10 +27,10 @@ class authController {
                         responseReturn(res, 200, { message: '✅ Admin login successful', token });
                         
                     } else {
-                        responseReturn(res, 401, { Error: '❌ Invalid password' });
+                        responseReturn(res, 401, { error: '❌ Invalid password' });
                     }
             } else {
-                responseReturn(res, 404, { Error: '❌ Email not found' });
+                responseReturn(res, 404, { error: '❌ Email not found' });
             }
 
         } catch (error) {
