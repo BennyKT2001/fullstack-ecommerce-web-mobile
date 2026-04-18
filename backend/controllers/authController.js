@@ -24,17 +24,17 @@ class authController {
                             sameSite: 'strict', //! This helps prevent CSRF attacks by ensuring the cookie is only sent in requests originating from the same site.
                             maxAge: 3600000 //! This sets the cookie to expire after 1 hour (3600000 milliseconds).
                         });
-                        responseReturn(res, 200, { message: '✅ Admin login successful', token });
+                        responseReturn(res, 200, { message: '✅ Admin login successful ✅', token });
                         
                     } else {
-                        responseReturn(res, 401, { error: '❌ Invalid password' });
+                        responseReturn(res, 401, { error: '❌ Invalid password ❌' });
                     }
             } else {
-                responseReturn(res, 404, { error: '❌ Email not found' });
+                responseReturn(res, 404, { error: '❌ Email not found ❌' });
             }
 
         } catch (error) {
-            responseReturn(res, 500, { message: '❌ Server error during admin login', error: error.message });
+            responseReturn(res, 500, { message: '❌ Server error during admin login ❌', error: error.message });
         }
     }
 }
