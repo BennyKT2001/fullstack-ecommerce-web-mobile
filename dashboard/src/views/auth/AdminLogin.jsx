@@ -1,9 +1,12 @@
-import React, { useState } from 'react'
+import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { FaLinkedin, FaGithub, FaTwitter, FaInstagram } from 'react-icons/fa'
 import { useDispatch, useSelector } from 'react-redux'
 import { admin_login } from '../../store/Reducers/authReducer'
 import { PropagateLoader } from 'react-spinners'
+import { toast } from 'react-hot-toast'
+// import 'react-toastify/dist/ReactToastify.css'
+
 
 const AdminLogin = () => {
   const [showPassword, setShowPassword] = useState(false)
@@ -22,7 +25,7 @@ const AdminLogin = () => {
 
   const dispatch = useDispatch()
 
-  const { loader } = useSelector((state) => state.auth)
+  const { loader, errorMessage } = useSelector((state) => state.auth)
 
   const [state, setState] = useState({
     email: "",
@@ -40,8 +43,22 @@ const AdminLogin = () => {
     e.preventDefault()
     dispatch(admin_login(state))
     // console.log("Form submitted with data:", state)
-    alert("Form submitted successfully!")
+    // alert("Form submitted successfully!")
   }
+
+  useEffect(() => {
+    if(errorMessage) {
+      toast.error(errorMessage, {
+        position: "top-right",
+        autoClose: 5000,
+        hideProgressBar: false,
+        closeOnClick: true,
+        pauseOnHover: true,
+        draggable: true,
+        progress: undefined,
+      });
+    }
+  }, [errorMessage])
 
   return (
     <div className="min-h-screen bg-[#fbf8ff] flex flex-col">
