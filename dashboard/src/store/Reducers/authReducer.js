@@ -28,7 +28,10 @@ export const authReducer = createSlice({
         userInfo: ""
     },
     reducers: {
-        
+        messageClear: (state, { payload }) => {
+            state.successMessage = "";
+            state.errorMessage = "";
+        }
     },
     extraReducers: (builder) => {
         builder
@@ -42,6 +45,8 @@ export const authReducer = createSlice({
         })
     }
 });
+
+export const { messageClear } = authReducer.actions;
 
 
 export default authReducer.reducer;

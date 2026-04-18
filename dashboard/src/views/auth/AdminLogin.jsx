@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { FaLinkedin, FaGithub, FaTwitter, FaInstagram } from 'react-icons/fa'
 import { useDispatch, useSelector } from 'react-redux'
-import { admin_login } from '../../store/Reducers/authReducer'
+import { admin_login, messageClear } from '../../store/Reducers/authReducer'
 import { PropagateLoader } from 'react-spinners'
 import { toast } from 'react-hot-toast'
 // import 'react-toastify/dist/ReactToastify.css'
@@ -68,9 +68,10 @@ const AdminLogin = () => {
           primary: '#f87171',
           secondary: '#FFFAEE'
         },
-      });
+      })
+      dispatch(messageClear())
     }
-  })
+  }, [errorMessage, dispatch])
 
   return (
     <div className="min-h-screen bg-[#fbf8ff] flex flex-col">
