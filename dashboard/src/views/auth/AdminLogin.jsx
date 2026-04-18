@@ -56,9 +56,21 @@ const AdminLogin = () => {
         pauseOnHover: true,
         draggable: true,
         progress: undefined,
+        theme: "dark",
+        style: {
+          border: '1px solid #f87171',
+          padding: '10px',
+          color: '#f87171',
+          fontWeight: 'bold',
+          backgroundColor: '#FFFAEE',
+        },
+        iconTheme: {
+          primary: '#f87171',
+          secondary: '#FFFAEE'
+        },
       });
     }
-  }, [errorMessage])
+  })
 
   return (
     <div className="min-h-screen bg-[#fbf8ff] flex flex-col">
