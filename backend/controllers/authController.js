@@ -24,7 +24,7 @@ class authController {
                             sameSite: 'strict', //! This helps prevent CSRF attacks by ensuring the cookie is only sent in requests originating from the same site.
                             maxAge: 3600000 //! This sets the cookie to expire after 1 hour (3600000 milliseconds).
                         });
-                        responseReturn(res, 200, { message: '✅ Admin login successful ✅', token });
+                        responseReturn(res, 200, { message: ' Admin login successful ✅', token });
                         
                     } else {
                         responseReturn(res, 401, { error: ' Invalid password ❌' });

@@ -43,6 +43,12 @@ export const authReducer = createSlice({
             state.errorMessage = payload.error;
             state.isAuthenticated = false;
         })
+        .addCase(admin_login.fulfilled, (state, { payload }) => {
+            state.loader = false;
+            state.successMessage = payload.message;
+            state.isAuthenticated = true;
+            state.userInfo = payload;
+        })
     }
 });
 

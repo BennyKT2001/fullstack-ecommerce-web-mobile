@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { FaLinkedin, FaGithub, FaTwitter, FaInstagram } from 'react-icons/fa'
 import { useDispatch, useSelector } from 'react-redux'
 import { admin_login, messageClear } from '../../store/Reducers/authReducer'
@@ -10,6 +10,8 @@ import { toast } from 'react-hot-toast'
 
 const AdminLogin = () => {
   const [showPassword, setShowPassword] = useState(false)
+
+  const navigate = useNavigate()
 
   const currentYear = new Date().getFullYear() // This will dynamically update the year in the footer.
 
@@ -25,7 +27,7 @@ const AdminLogin = () => {
 
   const dispatch = useDispatch()
 
-  const { loader, errorMessage } = useSelector((state) => state.auth)
+  const { loader, errorMessage, successMessage } = useSelector((state) => state.auth)
 
   const [state, setState] = useState({
     email: "",
@@ -69,9 +71,37 @@ const AdminLogin = () => {
           secondary: '#FFFAEE'
         },
       })
-      dispatch(messageClear())
+      setTimeout(() => {
+        dispatch(messageClear());
+      }, 20000); //! This will clear the error message after 20 seconds.
+    } if (successMessage) {
+      toast.success(successMessage, {
+        position: "top-right",
+        autoClose: 5000,
+        hideProgressBar: false,
+        closeOnClick: true,
+        pauseOnHover: true,
+        draggable: true,
+        progress: undefined,
+        theme: "dark",
+        style: {
+          border: '1px solid #34d399',
+          padding: '10px',
+          color: '#34d399',
+          fontWeight: 'bold',
+          backgroundColor: '#ECFDF5',
+        },
+        iconTheme: {
+          primary: '#34d399',
+          secondary: '#ECFDF5'
+        },
+      })
+      setTimeout(() => {
+      dispatch(messageClear());
+    }, 20000); //! This will clear the success message after 20 seconds.
+      navigate("/")
     }
-  }, [errorMessage, dispatch])
+  }, [dispatch, errorMessage, successMessage])
 
   return (
     <div className="min-h-screen bg-[#fbf8ff] flex flex-col">
