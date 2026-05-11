@@ -9,7 +9,8 @@ export const admin_login = createAsyncThunk(
             const { data } = await api.post("/admin_login", info, {
                 withCredentials: true,
             });
-            console.log(data);
+            localStorage.setItem("accessToken", data.token); // Store the access token in localStorage used for authentication in subsequent requests.
+            // console.log(data);
             return fulfillWithValue(data);
         } catch (error) {
             // console.log(error.response?.data);
