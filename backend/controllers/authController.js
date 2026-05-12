@@ -37,6 +37,23 @@ class authController {
             responseReturn(res, 500, { message: '❌ Server error during admin login ❌', error: error.message });
         }
     }
+
+    get_user = async (req, res) => {
+        //! retrieve user info based on authenticated user's ID or role.
+        const { id, role} = req;
+        try {
+            if (role === 'admin') {
+                const user = await Admin.findById(id).select('-password')
+                responseReturn(res, 200, { message: 'User retrieved successfully', userInfo: user });
+            } else {
+                responseReturn(res, 401, { error: 'Unauthorized access' });
+                console.log('Unauthorized access attempt to get user info');
+            }
+        } catch (error) {
+            responseReturn(res, 500, { message: 'Server error during user retrieval', error: error.message });
+            console.error('Server error during user retrieval', error);
+        }
+    }
 }
 
 export default new authController();
