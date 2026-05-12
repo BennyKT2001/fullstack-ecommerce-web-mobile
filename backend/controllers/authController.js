@@ -22,7 +22,7 @@ class authController {
                             httpOnly: true,
                             secure: process.env.NODE_ENV === 'production', //! This ensures that the cookie is only sent over HTTPS in production, enhancing security.
                             sameSite: 'strict', //! This helps prevent CSRF attacks by ensuring the cookie is only sent in requests originating from the same site.
-                            maxAge: 3600000 //! This sets the cookie to expire after 1 hour (3600000 milliseconds).
+                            expires: new Date(Date.now() + 2 * 24 * 60 * 60 * 1000) //! This sets the cookie to expire in 2 days, which is a common duration for authentication tokens. After this period, the user will need to log in again to obtain a new token.
                         });
                         responseReturn(res, 200, { message: ' Admin login successful ✅', token });
                         

@@ -1,7 +1,7 @@
 import jwt from 'jsonwebtoken';
 
 const generateToken = async (data) => {
-    const token = await jwt.sign(data, process.env.SECRET_KEY, { expiresIn: '1h' });
+    const token = await jwt.sign(data, process.env.SECRET_KEY, { expiresIn: '2d' });
     return token;
 }
 
