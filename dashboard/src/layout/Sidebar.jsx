@@ -1,11 +1,228 @@
-import React from 'react';
+import React from 'react'
+import { NavLink } from 'react-router-dom'
 
 const Sidebar = () => {
-    return (
-        <div>
-            <h1>Sidebar</h1>
-        </div>
-    );
-};
 
-export default Sidebar;
+  const menuItems = [
+    {
+      name: 'Dashboard',
+      icon: 'dashboard',
+    //   path: '/'
+    },
+    {
+      name: 'Orders',
+      icon: 'shopping_cart',
+    //   path: '/orders'
+    },
+    {
+      name: 'Categories',
+      icon: 'category',
+    //   path: '/categories'
+    },
+    {
+      name: 'Sellers',
+      icon: 'storefront',
+    //   path: '/sellers'
+    },
+    {
+      name: 'Analytics',
+      icon: 'monitoring',
+    //   path: '/analytics'
+    }
+  ]
+
+  return (
+    <aside
+      className='
+      fixed
+      left-0
+      top-0
+      w-[260px]
+      h-screen
+      bg-[#f5f2fb]
+      border-r border-[#ece8f5]
+      p-5
+      flex
+      flex-col
+      '
+    >
+
+      {/* LOGO */}
+      <div className='flex items-center gap-3 mb-8'>
+
+        <div
+          className='
+          w-[45px]
+          h-[45px]
+          rounded-xl
+          bg-[#1b2f95]
+          flex
+          items-center
+          justify-center
+          text-white
+          text-xl
+          '
+        >
+          🛍️
+        </div>
+
+        <div>
+          <h1 className='text-[20px] font-bold text-[#1b2f95] leading-none font-headline'>
+            BennyCart
+          </h1>
+
+          <p className='text-[11px] uppercase tracking-[2px] text-[#6b7280] mt-1'>
+            Admin Console
+          </p>
+        </div>
+
+      </div>
+
+      {/* MENU */}
+      <nav className='flex-1 flex flex-col gap-1'>
+
+        {menuItems.map((item) => (
+
+          <NavLink
+            key={item.name}
+            to={item.path}
+            className={({ isActive }) =>
+              `
+              flex
+              items-center
+              gap-3
+              px-4
+              py-3
+              rounded-xl
+              transition-all
+              duration-200
+              text-[14px]
+              font-medium
+
+              ${isActive
+                ? 'bg-[#e3e1ea] text-[#1b1b21]'
+                : 'text-[#4b5563] hover:bg-[#ebe8f3]'
+              }
+              `
+            }
+          >
+
+            {({ isActive }) => (
+              <>
+                <span
+                  className={`
+                  material-symbols-outlined
+                  text-[22px]
+                  ${isActive ? 'text-[#1b2f95]' : ''}
+                  `}
+                >
+                  {item.icon}
+                </span>
+
+                <span>
+                  {item.name}
+                </span>
+              </>
+            )}
+
+          </NavLink>
+
+        ))}
+
+      </nav>
+
+      {/* BUTTON */}
+      <div className='py-5'>
+
+        <button
+          className='
+          w-full
+          h-[50px]
+          rounded-xl
+          bg-gradient-to-br
+          from-[#1b2f95]
+          to-[#3749ad]
+          text-white
+          font-semibold
+          text-[14px]
+          flex
+          items-center
+          justify-center
+          gap-2
+          shadow-lg
+          hover:scale-[1.02]
+          transition-all
+          duration-200
+          '
+        >
+
+          <span className='material-symbols-outlined text-[20px]'>
+            add
+          </span>
+
+          <span>
+            Create Listing
+          </span>
+
+        </button>
+
+      </div>
+
+      {/* FOOTER */}
+      <div className='border-t border-[#e5e7eb] pt-4 flex flex-col gap-1'>
+
+        <button
+          className='
+          flex
+          items-center
+          gap-3
+          px-4
+          py-3
+          rounded-xl
+          text-[#4b5563]
+          hover:bg-[#ebe8f3]
+          transition-all
+          '
+        >
+
+          <span className='material-symbols-outlined'>
+            help
+          </span>
+
+          <span className='text-[14px] font-medium'>
+            Help Center
+          </span>
+
+        </button>
+
+        <button
+          className='
+          flex
+          items-center
+          gap-3
+          px-4
+          py-3
+          rounded-xl
+          text-red-500
+          hover:bg-red-100
+          transition-all
+          '
+        >
+
+          <span className='material-symbols-outlined'>
+            logout
+          </span>
+
+          <span className='text-[14px] font-medium'>
+            Logout
+          </span>
+
+        </button>
+
+      </div>
+
+    </aside>
+  )
+}
+
+export default Sidebar

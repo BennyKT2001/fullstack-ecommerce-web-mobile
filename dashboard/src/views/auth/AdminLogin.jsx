@@ -117,22 +117,22 @@ const AdminLogin = () => {
       <main className="flex-grow flex justify-center px-4 py-10">
         <div className="w-full max-w-md">
 
-          {/* TITLE */}
-          <div className="mb-8">
-            <h2 className="text-3xl font-extrabold text-gray-900 mb-2">
-              Welcome To BennyCart
-            </h2>
-            <p className="text-sm text-gray-500">
-              Please Sign In your account.
-            </p>
-          </div>
-
           {/* FORM */}
           <form onSubmit={submitHandler} className="space-y-6 bg-white p-6 rounded-xl shadow-sm">
 
+            {/* TITLE */}
+            <div className="mb-8 text-center">
+              <h2 className="text-3xl font-extrabold text-gray-900 mb-2">
+                Welcome To BennyCart
+              </h2>
+              <p className="text-sm text-gray-500">
+                Please Sign In your account.
+              </p>
+            </div>
+
             <div>
                 <div className="flex justify-center">
-                    <img src="http://localhost:5173/images/Benny1.png" alt="image" className="w-80 h-80 rounded-full" />
+                    <img src="http://localhost:5173/images/Benny1.png" alt="image" className="w-50 h-50 rounded-full" />
                 </div>
             </div>
 
