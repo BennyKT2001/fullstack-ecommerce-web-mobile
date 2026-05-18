@@ -1,9 +1,11 @@
 import React, { useEffect, useState } from 'react'
-import { Link, NavLink } from 'react-router-dom'
+import { Link, NavLink, useLocation } from 'react-router-dom'
 import { getNav } from '../navigation'
 
 
 const Sidebar = () => {
+
+    const { pathname } = useLocation()
 
     const [allNav, setAllNav] = useState([])
 
@@ -12,14 +14,14 @@ const Sidebar = () => {
         setAllNav(navLinks)
     }, [])
 
-    console.log(allNav)
+    // console.log(allNav)
 
   const menuItems = [
-    {
-      name: 'Dashboard',
-      icon: 'dashboard',
-    //   path: '/'
-    },
+    // {
+    //   name: 'Dashboard',
+    //   icon: 'dashboard',
+    // //   path: '/'
+    // },
     {
       name: 'Orders',
       icon: 'shopping_cart',
@@ -71,14 +73,14 @@ const Sidebar = () => {
         {/* MENU */}
         <nav className='flex-1 flex flex-col gap-1'>
 
-            {menuItems.map((item) => (
-
-                <NavLink key={item.name} to={item.path}
+            {allNav.map((item) => (
+    
+                <NavLink key={item.id} to={item.path}
                     className={({ isActive }) =>
-                    `flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200 text-[14px] font-medium
+                    `flex items-center gap-3 px-4 py-3 hover:pl-4 duration-700 cursor-pointer rounded-xl shadow text-[14px] font-medium
 
                     ${isActive
-                        ? 'bg-[#e3e1ea] text-[#1b1b21]'
+                        ? 'bg-[#1b2f95] text-white'
                         : 'text-[#4b5563] hover:bg-[#ebe8f3]'
                     }
                     `
@@ -87,16 +89,21 @@ const Sidebar = () => {
 
                     {({ isActive }) => (
                     <>
-                        <span className={` material-symbols-outlined text-[22px]
-                        ${isActive ? 'text-[#1b2f95]' : ''}
-                        `}
-                        >
-                        {item.icon}
-                        </span>
+                        <div className={`flex items-center gap-2 hover:pl-4 duration-700 shadow-lg
+                            ${isActive ? 'text-white' : 'text-[#4b5563] hover:bg-[#ebe8f3]'}
+                                `}
+                            >
+                                <span className={` material-symbols-outlined text-[22px]
+                                ${isActive ? 'text-white' : ''}
+                                `}
+                                >
+                                    {item.icon}
+                                </span>
 
-                        <span>
-                        {item.name}
-                        </span>
+                                <span className={`${isActive ? 'text-white' : ''}`}>
+                                    {item.title}
+                                </span>
+                        </div>
                     </>
                     )}
 
