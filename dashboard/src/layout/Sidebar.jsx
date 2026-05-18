@@ -77,7 +77,7 @@ const Sidebar = () => {
     
                 <NavLink key={item.id} to={item.path}
                     className={({ isActive }) =>
-                    `flex items-center gap-3 px-4 py-3 hover:pl-4 duration-700 cursor-pointer rounded-xl shadow text-[14px] font-medium
+                    `flex items-center gap-3 px-5 py-4 hover:pl-4 duration-700 cursor-pointer rounded shadow text-[14px] font-medium
 
                     ${isActive
                         ? 'bg-[#1b2f95] text-white'
@@ -89,20 +89,20 @@ const Sidebar = () => {
 
                     {({ isActive }) => (
                     <>
-                        <div className={`flex items-center gap-2 hover:pl-4 duration-700 shadow-lg
-                            ${isActive ? 'text-white' : 'text-[#4b5563] hover:bg-[#ebe8f3]'}
-                                `}
-                            >
-                                <span className={` material-symbols-outlined text-[22px]
-                                ${isActive ? 'text-white' : ''}
-                                `}
+                        <div className={`flex items-center gap-2 hover:pl-4 duration-700
+                                ${isActive ? 'text-white' : 'text-[#4b5563] hover:bg-[#ebe8f3]'}
+                                    `}
                                 >
-                                    {item.icon}
-                                </span>
+                                    <span className={` material-symbols-outlined text-[22px]
+                                    ${isActive ? 'text-white' : ''}
+                                    `}
+                                    >
+                                        {item.icon}
+                                    </span>
 
-                                <span className={`${isActive ? 'text-white' : ''}`}>
-                                    {item.title}
-                                </span>
+                                    <span className={`${isActive ? 'text-white' : ''}`}>
+                                        {item.title}
+                                    </span>
                         </div>
                     </>
                     )}
