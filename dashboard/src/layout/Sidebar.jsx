@@ -46,7 +46,7 @@ const Sidebar = () => {
 
   return (
     <aside className='fixed left-0 top-0 w-[260px] h-screen bg-[#f5f2fb] border-r 
-        border-[#ece8f5] p-5 flex flex-col '
+        border-[#ece8f5] p-5 flex flex-col overflow-y-auto'
     >
 
         {/* LOGO */}
@@ -71,13 +71,13 @@ const Sidebar = () => {
         </Link>
 
         {/* MENU */}
-        <nav className='flex-1 flex flex-col gap-1'>
+        <nav className='flex-1 flex flex-col gap-4'>
 
             {allNav.map((item) => (
     
                 <NavLink key={item.id} to={item.path}
                     className={({ isActive }) =>
-                    `flex items-center gap-3 px-5 py-4 hover:pl-4 duration-700 cursor-pointer rounded shadow text-[14px] font-medium
+                    `flex items-center gap-1 px-5 py-4 hover:pl-4 duration-700 cursor-pointer rounded shadow text-[14px] font-medium
 
                     ${isActive
                         ? 'bg-[#1b2f95] text-white'
@@ -114,7 +114,7 @@ const Sidebar = () => {
         </nav>
 
         {/* BUTTON */}
-        <div className='py-5'>
+        {/* <div className='py-5'>
 
             <button className=' w-full h-[50px] rounded-xl bg-gradient-to-br from-[#1b2f95] to-[#3749ad] text-white font-semibold text-[14px] flex
             items-center justify-center gap-2 shadow-lg hover:scale-[1.02] transition-all duration-200
@@ -131,23 +131,23 @@ const Sidebar = () => {
 
             </button>
 
-        </div>
+        </div> */}
 
       {/* FOOTER */}
-        <div className='border-t border-[#e5e7eb] pt-4 flex flex-col gap-1'>
+        <div className='border-t border-[#e5e7eb] pt-5 flex flex-col gap-1'>
 
             <button className=' flex items-center gap-3 px-4 py-3 rounded-xl 
                 text-[#4b5563] hover:bg-[#ebe8f3] transition-all
             '
             >
 
-            <span className='material-symbols-outlined'>
-                help
-            </span>
+                <span className='material-symbols-outlined'>
+                    help
+                </span>
 
-            <span className='text-[14px] font-medium'>
-                Help Center
-            </span>
+                <span className='text-[14px] font-medium'>
+                    Help Center
+                </span>
 
             </button>
 
