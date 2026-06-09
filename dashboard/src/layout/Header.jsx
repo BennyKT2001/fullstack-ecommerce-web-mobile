@@ -2,7 +2,7 @@ import React from 'react';
 
 const Header = ({showSidebar, setShowSidebar}) => {
     return (
-        <header className="ml-0 lg:ml-[260px] fixed top-0 left-0 right-0 z-40 bg-[#f5f2fb] rounded-md shadow-[0_12px_40px_rgba(27,27,33,0.06)]">
+        <header className="ml-0 lg:ml-[260px] fixed mb-3 top-3 left-3 right-3 h-[65px] z-40 bg-[#f5f2fb] rounded-md shadow-[0_12px_40px_rgba(27,27,33,0.06)]">
             <div className="flex justify-between items-center px-8 py-4 w-full h-[60px]">
 
                 <button className="lg:hidden  w-[40px] h-[40px] shadow-lg p-2 rounded-md justify-center items-center cursor-pointer hover:bg-surface-container-low transition-colors text-on-surface-variant" onClick={() => setShowSidebar(!showSidebar)}>

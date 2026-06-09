@@ -50,14 +50,14 @@ const Sidebar = ({ showSidebar, setShowSidebar }) => {
         <div onClick={() => setShowSidebar(false)} className={`fixed inset-0 bg-black/30 z-30 lg:hidden transition-opacity duration-300 ${!showSidebar ? 'invisible' : 'visible opacity-100'}`}>
 
         </div>
-        <aside className={`fixed top-0 left-0 w-[260px] h-screen z-40 bg-[#fff] border-r border-[#ece8f5] 
+        <aside className={`fixed top-0 left-0 w-[260px] h-screen z-40 bg-[#fff] border-r border-[#ece8f5] overflow-y-auto 
                 transition-transform duration-300 ${showSidebar ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}
                 `}
         >
 
             {/* LOGO */}
             <Link to='/'>
-                <div className='flex items-center gap-3 mb-8'>
+                <div className='flex items-center gap-3 px-5 py-4 mb-8'>
                     <div className=' w-[45px] h-[45px] rounded-xl bg-[#1b2f95] flex items-center 
                         justify-center text-white text-xl'
                     >
@@ -77,7 +77,7 @@ const Sidebar = ({ showSidebar, setShowSidebar }) => {
             </Link>
 
             {/* MENU */}
-            <nav className='flex-1 flex flex-col gap-4'>
+            <nav className='flex-1 flex flex-col gap-4 px-3'>
 
                 {allNav.map((item) => (
         
@@ -139,8 +139,8 @@ const Sidebar = ({ showSidebar, setShowSidebar }) => {
 
             </div> */}
 
-        {/* FOOTER */}
-            <div className='border-t border-[#e5e7eb] pt-5 flex flex-col gap-1'>
+            {/* FOOTER */}
+            <div className='border-t mb-10 border-[#e5e7eb] pt-5 flex flex-col gap-1'>
 
                 <button className=' flex items-center gap-3 px-4 py-3 rounded-xl 
                     text-[#4b5563] hover:bg-[#ebe8f3] transition-all
