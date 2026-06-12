@@ -23,9 +23,9 @@ const AdminDashboard = () => {
                 </div>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+            <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
                 {/* <!-- TOTAL SALES --> */}
-                <div className="bg-surface-container-lowest p-2 rounded-xl shadow-sm border border-outline-variant/10 flex items-center gap-4">
+                <div className="bg-surface-container-lowest p-2 rounded-xl shadow-lg duration-700 transition-shadow border border-outline-variant/10 flex items-center gap-4">
                     <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
                         {/* <span className="material-symbols-outlined">payments</span> */}
                         <MdOutlinePayment className="w-6 h-6" />
@@ -36,7 +36,7 @@ const AdminDashboard = () => {
                     </div>
                 </div>
                 {/* <!-- TOTAL PRODUCTS --> */}
-                <div className="bg-surface-container-lowest p-2 rounded-xl shadow-sm border border-outline-variant/10 flex items-center gap-4">
+                <div className="bg-surface-container-lowest p-2 rounded-xl shadow-lg border border-outline-variant/10 flex items-center gap-4">
                     <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
                         {/* <span className="material-symbols-outlined">inventory_2</span> */}
                         <AiFillProduct className="w-6 h-6" />
@@ -49,7 +49,7 @@ const AdminDashboard = () => {
                     </div>
                 </div>
                 {/* <!-- TOTAL SELLERS --> */}
-                <div className="bg-surface-container-lowest p-2 rounded-xl shadow-sm border border-outline-variant/10 flex items-center gap-4">
+                <div className="bg-surface-container-lowest p-2 rounded-xl shadow-lg border border-outline-variant/10 flex items-center gap-4">
                     <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
                         {/* <span className="material-symbols-outlined">group</span> */}
                         <FaUsers className="w-6 h-6" />
@@ -60,7 +60,7 @@ const AdminDashboard = () => {
                     </div>
                 </div>
                 {/* <!-- TOTAL ORDERS --> */}
-                <div className="bg-surface-container-lowest p-2 rounded-xl shadow-md border border-outline-variant/10 flex items-center gap-4">
+                <div className="bg-surface-container-lowest p-2 rounded-xl shadow-lg border border-outline-variant/10 flex items-center gap-4">
                     <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
                         {/* <span className="material-symbols-outlined">shopping_cart</span> */}
                         <TiShoppingCart className="w-6 h-6" />
