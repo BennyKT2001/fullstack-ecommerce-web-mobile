@@ -160,9 +160,7 @@ const AdminLogin = () => {
               </label>
 
               {/* TOGGLE BUTTON */}
-              <button
-                type="button"
-                onClick={() => setShowPassword(!showPassword)}
+              <button type="button" onClick={() => setShowPassword(!showPassword)}
                 className="absolute right-3 top-3 text-gray-500 text-sm"
               >
                 {showPassword ? "🙈" : "👁️"}

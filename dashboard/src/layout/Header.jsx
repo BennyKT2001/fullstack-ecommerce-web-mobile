@@ -1,8 +1,9 @@
 import React from 'react';
+import Benny from '/images/Benny.jpeg'
 
 const Header = ({showSidebar, setShowSidebar}) => {
     return (
-        <header className="ml-0 lg:ml-[260px] fixed mb-3 top-3 left-3 right-3 h-[65px] z-40 bg-[#f5f2fb] rounded-md shadow-[0_12px_40px_rgba(27,27,33,0.06)]">
+        <header className="ml-0 lg:ml-[260px] fixed mb-3 top-3 left-3 right-3 h-[65px] z-40 bg-[#cfcdd571] rounded-md shadow-[0_12px_40px_rgba(27,27,33,0.06)]">
             <div className="flex justify-between items-center px-8 py-4 w-full h-[60px]">
 
                 <button className="lg:hidden  w-[40px] h-[40px] shadow-lg p-2 rounded-md justify-center items-center cursor-pointer hover:bg-surface-container-low transition-colors text-on-surface-variant" onClick={() => setShowSidebar(!showSidebar)}>
@@ -10,10 +11,10 @@ const Header = ({showSidebar, setShowSidebar}) => {
                 </button>
 
                 {/* <!-- Search Section --> */}
-                <div className="flex-1 max-w-xl">
+                <div className="hidden md:block flex-1 max-w-xl">
                     <div className="relative flex items-center">
                         <span className="material-symbols-outlined absolute left-4 text-on-surface-variant">search</span>
-                        <input className="w-full pl-12 pr-4 py-2.5 bg-surface-container-high border-none rounded-xl text-on-surface bg-gray-200 placeholder:text-on-surface-variant/60 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Search orders, sellers, or products..." type="text"/>
+                        <input className="w-full pl-12 pr-4 py-2.5 bg-surface-container-high border-none rounded-xl text-on-surface bg-gray-200 placeholder:text-on-surface-variant/60 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Search orders, sellers, or products..." type="text" name="search"/>
                     </div>
                 </div>
                 {/* <!-- Trailing Actions --> */}
@@ -29,11 +30,11 @@ const Header = ({showSidebar, setShowSidebar}) => {
 
                     <div className="h-8 w-[1px] bg-outline-variant/30 mx-2"></div>
                     <div className="flex items-center gap-3 pl-2">
-                        <div className="text-right hidden sm:block">
-                            <p className="text-sm font-bold text-on-surface leading-none">Admin User</p>
-                            <p className="text-[11px] text-on-surface-variant font-medium mt-1">Super Admin</p>
+                        <div className="text-end hidden sm:block">
+                            <p className="text-sm font-bold text-on-surface leading-none">Benedict Kitwa</p>
+                            <p className="text-[11px] text-on-surface-variant font-medium mt-1">BennyCart Admin</p>
                         </div>
-                        <img className="h-10 w-10 rounded-full object-cover" src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YWRtaW4lMjB1c2VyJTIwcHJvZmlsZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60" alt="User Avatar"/>
+                        <img className="h-10 w-10 rounded-full object-cover" src={Benny} alt="User Avatar"/>
                     </div>
                 </div>
             </div>
