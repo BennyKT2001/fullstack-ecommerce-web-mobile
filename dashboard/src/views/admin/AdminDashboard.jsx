@@ -71,6 +71,100 @@ const AdminDashboard = () => {
                     </div>
                 </div>
             </div>
+
+            {/* <!-- Row 1: Performance Bento --> */}
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                {/* <!-- Large Performance Graph --> */}
+                <div className="lg:col-span-2 bg-surface-container-lowest p-6 rounded-xl shadow-sm relative overflow-hidden group">
+                    <div className="flex justify-between items-start mb-8">
+                        <div>
+                            <h3 className="font-headline text-lg font-bold">Performance Trends</h3>
+                            <p className="text-sm text-on-surface-variant">Daily transaction volume &amp; revenue growth</p>
+                        </div>
+                        <div className="flex items-center gap-2">
+                            <span className="flex items-center gap-1 text-[11px] font-bold text-green-600 bg-green-50 px-2 py-1 rounded-lg">
+                                <span className="material-symbols-outlined text-xs">trending_up</span> +12.5%
+                            </span>
+                        </div>
+                    </div>
+                    {/* <!-- Simplified Visual Representation of a Bar Graph --> */}
+                    <div className="flex items-end justify-between h-48 gap-3">
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '40%' }} />
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '60%' }} />
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '45%' }} />
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '75%' }} />
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '90%' }} />
+                        <div className="flex-1 bg-blue-600 rounded-t-lg" style={{ height: '50%' }} />
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '55%' }} />
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '80%' }} />
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '35%' }} />
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '60%' }} />
+                    </div>
+                    <div className="flex justify-between mt-4 text-[10px] text-on-surface-variant font-bold uppercase tracking-wider">
+                        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+                    </div>
+                </div>
+                {/* <!-- Chat/Messages Widget --> */}
+                <div className="bg-surface-container-low rounded-xl flex flex-col overflow-hidden">
+                    <div className="p-6 bg-surface-container-lowest border-b border-outline-variant/10 flex justify-between items-center">
+                        <h3 className="font-headline font-bold">Recent Messages</h3>
+                        <span className="bg-primary text-on-primary text-[10px] px-2 py-0.5 rounded-full">4 New</span>
+                    </div>
+
+                    {/* <!-- Message List --> */}
+                    <div className="flex-1 p-4 space-y-4 overflow-y-auto max-h-[300px]">
+
+                            {/* <!-- Message Item --> */}
+                            <div className="flex gap-3 hover:bg-surface-container-lowest p-2 rounded-xl transition-colors cursor-pointer group">
+                                <div className="relative flex-shrink-0">
+                                    <img className="w-10 h-10 rounded-full object-cover" data-alt="Close up portrait of a smiling female customer support representative in a bright office environment. She is wearing a light-toned headset and looks professional and approachable, set against a backdrop of indigo brand colors and modern furniture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu08HpCIG513Pjvcp-onhzo_-G_TlzqXzfOwT7vgl7Ui0lSNaaXJI3gZVMAUGeJp8mUm2xJnnoxEGQydEczF9g7MmFrQZnIpUpTIDeboWORp0mxd8GhmAIxnV8Vr3e01wYHRWTHLDPBxuaaaM5g407EoRXf3oGCBNGNpouN1bA8OMh9oxLYFN_zLLWOeC5Mi3JAa3harLlH4nsqliq1U2T2QR4y6HslBzpchEAJITNxmGEz3LMcwmTnV1O8SXROMo7GiwWtYGUu_tC"/>
+
+                                        <span className="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-surface-container-low rounded-full"></span>
+                                </div>
+                                <div className="flex-1 min-w-0">
+                                    <div className="flex justify-between items-baseline">
+                                        <p className="text-sm font-bold truncate">Sarah Johnson</p>
+                                        <span className="text-[10px] text-on-surface-variant">2m ago</span>
+                                    </div>
+                                    <p className="text-xs text-on-surface-variant truncate">Where is my order #5492?</p>
+                                </div>
+                            </div>
+                            {/* <!-- Message Item --> */}
+                            <div className="flex gap-3 hover:bg-surface-container-lowest p-2 rounded-xl transition-colors cursor-pointer group">
+                                <div className="relative flex-shrink-0">
+                                    <img className="w-10 h-10 rounded-full object-cover" data-alt="A portrait of a male vendor with a warm smile, wearing a casual denim shirt. He represents a professional seller on the BennyCart platform. The scene is shot with a shallow depth of field in a clean, brightly lit workshop with subtle blue-toned lighting in the shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk0b_VK9ywalcI4YR_fGQ182VvuLQQtl2-DvKTd9mQCwA3QLs9tir5XxxU88K4n_gtwMhCbCa5sDkgBgs0R8xaW3Oa0qVtD4G294CgA1RG7ZvORk5XwBIl5-h-HC4GgZr169IR3Lt_Gs7BBvduo-D56ZsxyADzaHoVO10RaEQwJ-QCRhjCk0LvbrBXP6EoCpKUAcqe51QvI3ToY7a7b_8zJ6l_lXZSegk-OgMo8VVWUsEHMKhsTbD6LKA3OLKQmcIT4FOXOnh64QEE"/>
+
+                                    <span className="absolute bottom-0 right-0 w-3 h-3 bg-surface-variant border-2 border-surface-container-low rounded-full"></span>
+                                </div>
+                                <div className="flex-1 min-w-0">
+                                    <div className="flex justify-between items-baseline">
+                                        <p className="text-sm font-bold truncate">Mark’s Electronics</p>
+                                        <span className="text-[10px] text-on-surface-variant">1h ago</span>
+                                    </div>
+                                    <p className="text-xs text-on-surface-variant truncate">I have updated the stock for the...</p>
+                                </div>
+                            </div>
+                            {/* <!-- Message Item --> */}
+                            <div className="flex gap-3 hover:bg-surface-container-lowest p-2 rounded-xl transition-colors cursor-pointer group">
+                                <div className="relative flex-shrink-0">
+                                    <img className="w-10 h-10 rounded-full object-cover" data-alt="A portrait of a male vendor with a warm smile, wearing a casual denim shirt. He represents a professional seller on the BennyCart platform. The scene is shot with a shallow depth of field in a clean, brightly lit workshop with subtle blue-toned lighting in the shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk0b_VK9ywalcI4YR_fGQ182VvuLQQtl2-DvKTd9mQCwA3QLs9tir5XxxU88K4n_gtwMhCbCa5sDkgBgs0R8xaW3Oa0qVtD4G294CgA1RG7ZvORk5XwBIl5-h-HC4GgZr169IR3Lt_Gs7BBvduo-D56ZsxyADzaHoVO10RaEQwJ-QCRhjCk0LvbrBXP6EoCpKUAcqe51QvI3ToY7a7b_8zJ6l_lXZSegk-OgMo8VVWUsEHMKhsTbD6LKA3OLKQmcIT4FOXOnh64QEE"/>
+
+                                    <span className="absolute bottom-0 right-0 w-3 h-3 bg-surface-variant border-2 border-surface-container-low rounded-full"></span>
+                                </div>
+                                <div className="flex-1 min-w-0">
+                                    <div className="flex justify-between items-baseline">
+                                        <p className="text-sm font-bold truncate">Alex Rivera</p>
+                                        <span className="text-[10px] text-on-surface-variant">3h ago</span>
+                                    </div>
+                                    <p className="text-xs text-on-surface-variant truncate">The payout for last week is...</p>
+                                </div>
+                            </div>
+                            <button className="p-3 text-xs font-bold text-blue-600 hover:bg-surface-container-high transition-colors w-full uppercase tracking-tighter cursor-pointer rounded-b-xl">
+                                    View All Messages
+                            </button>
+                        </div>
+                </div>
+            </div>
         </div>
     );
 };
