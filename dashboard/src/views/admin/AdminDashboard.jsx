@@ -26,6 +26,9 @@ const AdminDashboard = () => {
         ],
         options : {
             colors: ['#1E90FF', '#28a745', '#ffc107'],
+            plotOptions: {
+                radius: 30,
+            },
             chart: {
                 background: 'transparent',
                 toolbar: {
@@ -62,6 +65,27 @@ const AdminDashboard = () => {
                 offsetY: -25,
                 offsetX: -5
             },
+            responsive: [{
+                breakpoint: 600,
+                yaxis: {
+                    categories: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+                },
+                options: {
+                    chart: {
+                        height: 300
+                    },
+                    legend: {
+                        position: 'bottom',
+                        offsetX: 0,
+                        offsetY: 0
+                    },
+                    plotOptions: {
+                        bar: {
+                            horizontal: true,
+                        }
+                    }
+                }
+            }],
              tooltip: {
                 theme: 'dark',
                 marker: {
@@ -139,7 +163,7 @@ const AdminDashboard = () => {
             </div>
 
             {/* <!-- Row 1: Performance Bento --> */}
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 lg:grid-cols-3 gap-6">
                 {/* <!-- Large Performance Graph --> */}
                 <div className="lg:col-span-2 bg-surface-container-lowest p-6 rounded-xl shadow-sm relative overflow-hidden group">
                     <div className="flex justify-between items-start mb-8">
