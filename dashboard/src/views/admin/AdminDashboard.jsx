@@ -4,8 +4,74 @@ import { TiShoppingCart } from "react-icons/ti";
 import { BsCalendar2Date } from "react-icons/bs";
 import { MdOutlinePayment } from "react-icons/md";
 import { AiFillProduct } from "react-icons/ai";
+import Chart from 'react-apexcharts';
 
 const AdminDashboard = () => {
+
+    // Sample data for the performance graph
+    const state = {
+        series : [
+            {
+                name: 'Orders',
+                data: [10, 15, 8, 20, 25, 30, 18, 22, 28, 12, 20, 35]
+            },
+            {
+                name: 'Revenue',
+                data: [9, 12, 6, 18, 22, 27, 15, 20, 25, 10, 18, 30]
+            },
+            {
+                name: 'Sellers',
+                data: [6, 10, 4, 12, 18, 22, 10, 15, 20, 8, 12, 25]
+            }
+        ],
+        options : {
+            colors: ['#1E90FF', '#28a745', '#ffc107'],
+            chart: {
+                background: 'transparent',
+                toolbar: {
+                    show: true,
+                     tools: {
+                        download: true,
+                        selection: true,
+                        zoom: true,
+                        zoomin: true,
+                        zoomout: true,
+                        pan: true,
+                        reset: true,
+
+                    }
+                }
+        },
+            dataLabels: {
+                enabled: false,
+            },
+            stroke: {
+                curve: 'smooth',
+                show: true,
+                lineCap: 'butt',
+                color: '#9e9e9e',
+                dashArray: 0,
+            },
+            xaxis: {
+                categories: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+            },
+            legend: {
+                position: 'top',
+                horizontalAlign: 'right',
+                floating: true,
+                offsetY: -25,
+                offsetX: -5
+            },
+             tooltip: {
+                theme: 'dark',
+                marker: {
+                    show: true,
+                    radius: 3
+                }
+             }
+        }
+    }
+
     return (
         <div className="p-8 space-y-8 bg-gray-150 min-h-screen">
             {/* <!-- Page Header --> */}
@@ -88,21 +154,28 @@ const AdminDashboard = () => {
                         </div>
                     </div>
                     {/* <!-- Simplified Visual Representation of a Bar Graph --> */}
-                    <div className="flex items-end justify-between h-48 gap-3">
-                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '40%' }} />
-                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '60%' }} />
-                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '45%' }} />
+                    <div className="flex flex-col lg:flex-row lg:items-end mt-1 items-end justify-between h-[400px] gap-3">
+                    
+                        <div className="flex-1 bg-gray-300 h-[400px] justify-between rounded-t-lg">
+                            {/* <!-- Bar Graph with Apex Charts --> */}
+                            <Chart options={state.options} series={state.series} type='bar' height='100%'/>
+                        </div>
+
+                        {/* Sample of the bar graph */}
+                        {/* <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '45%' }} />
                         <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '75%' }} />
                         <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '90%' }} />
                         <div className="flex-1 bg-blue-600 rounded-t-lg" style={{ height: '50%' }} />
                         <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '55%' }} />
                         <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '80%' }} />
-                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '35%' }} />
-                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '60%' }} />
+                        <div className="flex-1 bg-gray-300 rounded-t-lg" style={{ height: '35%' }} /> */}
+
                     </div>
-                    <div className="flex justify-between mt-4 text-[10px] text-on-surface-variant font-bold uppercase tracking-wider">
+
+                    {/* <div className="flex justify-between mt-4 text-[10px] text-on-surface-variant font-bold uppercase tracking-wider">
                         <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
-                    </div>
+                    </div> */}
+
                 </div>
                 {/* <!-- Chat/Messages Widget --> */}
                 <div className="bg-surface-container-low rounded-xl flex flex-col overflow-hidden">
@@ -123,10 +196,10 @@ const AdminDashboard = () => {
                                 </div>
                                 <div className="flex-1 min-w-0">
                                     <div className="flex justify-between items-baseline">
-                                        <p className="text-sm font-bold truncate">Sarah Johnson</p>
+                                        <p className="text-sm font-bold truncate">User 1</p>
                                         <span className="text-[10px] text-on-surface-variant">2m ago</span>
                                     </div>
-                                    <p className="text-xs text-on-surface-variant truncate">Where is my order #5492?</p>
+                                    <p className="text-xs text-on-surface-variant truncate">Dear Benny Kitwa, I'am reaching out regarging...</p>
                                 </div>
                             </div>
                             {/* <!-- Message Item --> */}
@@ -134,14 +207,14 @@ const AdminDashboard = () => {
                                 <div className="relative flex-shrink-0">
                                     <img className="w-10 h-10 rounded-full object-cover" data-alt="A portrait of a male vendor with a warm smile, wearing a casual denim shirt. He represents a professional seller on the BennyCart platform. The scene is shot with a shallow depth of field in a clean, brightly lit workshop with subtle blue-toned lighting in the shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk0b_VK9ywalcI4YR_fGQ182VvuLQQtl2-DvKTd9mQCwA3QLs9tir5XxxU88K4n_gtwMhCbCa5sDkgBgs0R8xaW3Oa0qVtD4G294CgA1RG7ZvORk5XwBIl5-h-HC4GgZr169IR3Lt_Gs7BBvduo-D56ZsxyADzaHoVO10RaEQwJ-QCRhjCk0LvbrBXP6EoCpKUAcqe51QvI3ToY7a7b_8zJ6l_lXZSegk-OgMo8VVWUsEHMKhsTbD6LKA3OLKQmcIT4FOXOnh64QEE"/>
 
-                                    <span className="absolute bottom-0 right-0 w-3 h-3 bg-surface-variant border-2 border-surface-container-low rounded-full"></span>
+                                    <span className="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-surface-container-low rounded-full"></span>
                                 </div>
                                 <div className="flex-1 min-w-0">
                                     <div className="flex justify-between items-baseline">
-                                        <p className="text-sm font-bold truncate">Mark’s Electronics</p>
+                                        <p className="text-sm font-bold truncate">User 2 </p>
                                         <span className="text-[10px] text-on-surface-variant">1h ago</span>
                                     </div>
-                                    <p className="text-xs text-on-surface-variant truncate">I have updated the stock for the...</p>
+                                    <p className="text-xs text-on-surface-variant truncate">Dear Kitwa, Please note that I have updated the stock for the...</p>
                                 </div>
                             </div>
                             {/* <!-- Message Item --> */}
@@ -149,14 +222,14 @@ const AdminDashboard = () => {
                                 <div className="relative flex-shrink-0">
                                     <img className="w-10 h-10 rounded-full object-cover" data-alt="A portrait of a male vendor with a warm smile, wearing a casual denim shirt. He represents a professional seller on the BennyCart platform. The scene is shot with a shallow depth of field in a clean, brightly lit workshop with subtle blue-toned lighting in the shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAk0b_VK9ywalcI4YR_fGQ182VvuLQQtl2-DvKTd9mQCwA3QLs9tir5XxxU88K4n_gtwMhCbCa5sDkgBgs0R8xaW3Oa0qVtD4G294CgA1RG7ZvORk5XwBIl5-h-HC4GgZr169IR3Lt_Gs7BBvduo-D56ZsxyADzaHoVO10RaEQwJ-QCRhjCk0LvbrBXP6EoCpKUAcqe51QvI3ToY7a7b_8zJ6l_lXZSegk-OgMo8VVWUsEHMKhsTbD6LKA3OLKQmcIT4FOXOnh64QEE"/>
 
-                                    <span className="absolute bottom-0 right-0 w-3 h-3 bg-surface-variant border-2 border-surface-container-low rounded-full"></span>
+                                    <span className="absolute bottom-0 right-0 w-3 h-3 bg-gray-400 border-2 border-surface-container-low rounded-full"></span>
                                 </div>
                                 <div className="flex-1 min-w-0">
                                     <div className="flex justify-between items-baseline">
-                                        <p className="text-sm font-bold truncate">Alex Rivera</p>
+                                        <p className="text-sm font-bold truncate">User 3</p>
                                         <span className="text-[10px] text-on-surface-variant">3h ago</span>
                                     </div>
-                                    <p className="text-xs text-on-surface-variant truncate">The payout for last week is...</p>
+                                    <p className="text-xs text-on-surface-variant truncate">Benny Kitwa, I'm following up regarding the order made last week is...</p>
                                 </div>
                             </div>
                             <button className="p-3 text-xs font-bold text-blue-600 hover:bg-surface-container-high transition-colors w-full uppercase tracking-tighter cursor-pointer rounded-b-xl">
