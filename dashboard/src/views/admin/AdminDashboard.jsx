@@ -5,6 +5,7 @@ import { BsCalendar2Date } from "react-icons/bs";
 import { MdOutlinePayment } from "react-icons/md";
 import { AiFillProduct } from "react-icons/ai";
 import Chart from 'react-apexcharts';
+import { Link, Links } from 'react-router-dom';
 
 const AdminDashboard = () => {
 
@@ -162,10 +163,11 @@ const AdminDashboard = () => {
                 </div>
             </div>
 
-            {/* <!-- Row 1: Performance Bento --> */}
+            {/* <!-- Row 1: Performance Bento flex flex-col --> */}
             <div className="grid grid-cols-1 md:grid-cols-2 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 lg:grid-cols-3 gap-6">
+
                 {/* <!-- Large Performance Graph --> */}
-                <div className="lg:col-span-2 bg-surface-container-lowest p-6 rounded-xl shadow-sm relative overflow-hidden group">
+                <div className="lg:col-span-2 bg-surface-container-lowest p-6 rounded-xl shadow-sm relative overflow-hidden group hover:shadow-lg transition-shadow">
                     <div className="flex justify-between items-start mb-8">
                         <div>
                             <h3 className="font-headline text-lg font-bold">Performance Trends</h3>
@@ -201,8 +203,9 @@ const AdminDashboard = () => {
                     </div> */}
 
                 </div>
+
                 {/* <!-- Chat/Messages Widget --> */}
-                <div className="bg-surface-container-low rounded-xl flex flex-col overflow-hidden">
+                <div className="bg-surface-container-low rounded-xl flex flex-col overflow-hidden shadow-sm border border-outline-variant/10 transition-shadow hover:shadow-lg">
                     <div className="p-6 bg-surface-container-lowest border-b border-outline-variant/10 flex justify-between items-center">
                         <h3 className="font-headline font-bold">Recent Messages</h3>
                         <span className="bg-primary text-on-primary text-[10px] px-2 py-0.5 rounded-full">4 New</span>
@@ -256,9 +259,13 @@ const AdminDashboard = () => {
                                     <p className="text-xs text-on-surface-variant truncate">Benny Kitwa, I'm following up regarding the order made last week is...</p>
                                 </div>
                             </div>
-                            <button className="p-3 text-xs font-bold text-blue-600 hover:bg-surface-container-high transition-colors w-full uppercase tracking-tighter cursor-pointer rounded-b-xl">
+                            {/* <!-- View All Messages Button --> */}
+                            <Link to="" className="p-3 text-xs text-center items-center font-bold text-blue-600 hover:bg-surface-container-high transition-colors w-full uppercase tracking-tighter cursor-pointer rounded-b-xl border-t border-outline-variant/10">
+                                View All Messages
+                            </Link>
+                            {/* <button className="p-3 text-xs font-bold text-blue-600 hover:bg-surface-container-high transition-colors w-full uppercase tracking-tighter cursor-pointer rounded-b-xl">
                                     View All Messages
-                            </button>
+                            </button> */}
                         </div>
                 </div>
             </div>
@@ -267,3 +274,5 @@ const AdminDashboard = () => {
 };
 
 export default AdminDashboard;
+
+// bg-surface-container-low grid-cols-1 md:grid-cols-2 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4 lg:grid-cols-3 gap-6 border flex flex-col border-outline-variant/10 rounded-xl shadow-md overflow-hidden
