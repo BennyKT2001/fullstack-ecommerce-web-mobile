@@ -269,6 +269,147 @@ const AdminDashboard = () => {
                         </div>
                 </div>
             </div>
+
+            {/* <!-- Row 2: Recent Orders Table --> */}
+            <div className="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden">
+                <div className="px-6 py-5 border-b border-outline-variant/10 flex justify-between items-center">
+                    <h3 className="font-headline text-lg font-bold text-on-surface">Recent Orders</h3>
+                    <button className="text-sm font-semibold text-primary hover:bg-surface-container-low px-4 py-2 rounded-lg transition-colors">
+                        Export CSV
+                    </button>
+                </div>
+                <div className="overflow-x-auto">
+                    <table className="w-full text-left border-collapse">
+                        <thead>
+                            <tr className="bg-surface-container-low/50">
+                                <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant">
+                                    Order ID
+                                </th>
+                                <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant">
+                                    Price
+                                </th>
+                                <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant">
+                                    Payment Status
+                                </th>
+                                <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant">
+                                    Order Status
+                                </th>
+                                <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant text-right">
+                                    Actions
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody className="divide-y divide-outline-variant/5">
+                            {/* <!-- Order 1 --> */}
+                            <tr className="hover:bg-surface-container-low transition-colors">
+                                <td className="px-6 py-4 font-bold text-sm text-primary">#ORD-94021</td>
+                                <td className="px-6 py-4 text-sm font-medium">$249.99</td>
+                                <td className="px-6 py-4">
+                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[11px] font-bold">
+                                <span className="w-1.5 h-1.5 rounded-full bg-green-600"></span> Completed
+                                                                    </span>
+                                </td>
+                                <td className="px-6 py-4">
+                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant text-[11px] font-bold">
+                                                                        Shipped
+                                                                    </span>
+                                </td>
+                                <td className="px-6 py-4 text-right">
+                                    <button className="p-1.5 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                        <span className="material-symbols-outlined">visibility</span>
+                                    </button>
+                                    <button className="p-1.5 text-on-surface-variant hover:text-error hover:bg-error/10 rounded-lg transition-all ml-2">
+                                        <span className="material-symbols-outlined">more_vert</span>
+                                    </button>
+                                </td>
+                            </tr>
+                            {/* <!-- Order 2 --> */}
+                            <tr className="hover:bg-surface-container-low transition-colors">
+                                <td className="px-6 py-4 font-bold text-sm text-primary">#ORD-93882</td>
+                                <td className="px-6 py-4 text-sm font-medium">$89.00</td>
+                                <td className="px-6 py-4">
+                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[11px] font-bold">
+                                <span className="w-1.5 h-1.5 rounded-full bg-green-600"></span> Completed
+                                                                    </span>
+                                </td>
+                                <td className="px-6 py-4">
+                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant text-[11px] font-bold">
+                                                                        Pending
+                                                                    </span>
+                                </td>
+                                <td className="px-6 py-4 text-right">
+                                    <button className="p-1.5 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                        <span className="material-symbols-outlined">visibility</span>
+                                    </button>
+                                    <button className="p-1.5 text-on-surface-variant hover:text-error hover:bg-error/10 rounded-lg transition-all ml-2">
+                                        <span className="material-symbols-outlined">more_vert</span>
+                                    </button>
+                                </td>
+                            </tr>
+                            {/* <!-- Order 3 --> */}
+                            <tr className="hover:bg-surface-container-low transition-colors">
+                                <td className="px-6 py-4 font-bold text-sm text-primary">#ORD-93710</td>
+                                <td className="px-6 py-4 text-sm font-medium">$1,250.50</td>
+                                <td className="px-6 py-4">
+                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-error-container text-on-error-container text-[11px] font-bold">
+                                <span className="w-1.5 h-1.5 rounded-full bg-error"></span> Failed
+                                                                    </span>
+                                </td>
+                                <td className="px-6 py-4">
+                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-highest text-on-surface-variant text-[11px] font-bold">
+                                                                        Cancelled
+                                                                    </span>
+                                </td>
+                                <td className="px-6 py-4 text-right">
+                                    <button className="p-1.5 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                        <span className="material-symbols-outlined">visibility</span>
+                                    </button>
+                                    <button className="p-1.5 text-on-surface-variant hover:text-error hover:bg-error/10 rounded-lg transition-all ml-2">
+                                        <span className="material-symbols-outlined">more_vert</span>
+                                    </button>
+                                </td>
+                            </tr>
+                            {/* <!-- Order 4 --> */}
+                            <tr className="hover:bg-surface-container-low transition-colors">
+                                <td className="px-6 py-4 font-bold text-sm text-primary">#ORD-93665</td>
+                                <td className="px-6 py-4 text-sm font-medium">$42.00</td>
+                                <td className="px-6 py-4">
+                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[11px] font-bold">
+                                <span className="w-1.5 h-1.5 rounded-full bg-green-600"></span> Completed
+                                                                    </span>
+                                </td>
+                                <td className="px-6 py-4">
+                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-[11px] font-bold">
+                                                                        Delivered
+                                                                    </span>
+                                </td>
+                                <td className="px-6 py-4 text-right">
+                                    <button className="p-1.5 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                        <span className="material-symbols-outlined">visibility</span>
+                                    </button>
+                                    <button className="p-1.5 text-on-surface-variant hover:text-error hover:bg-error/10 rounded-lg transition-all ml-2">
+                                        <span className="material-symbols-outlined">more_vert</span>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div className="px-6 py-4 bg-surface-container-low/30 border-t border-outline-variant/10 flex justify-between items-center">
+                <p className="text-xs text-on-surface-variant">Showing 4 of 1,240 orders</p>
+                <div className="flex gap-2">
+                <button className="p-2 rounded-lg bg-surface-container-lowest border border-outline-variant/20 hover:bg-surface-container-high transition-colors">
+                <span className="material-symbols-outlined text-sm">chevron_left</span>
+                </button>
+                <button className="p-2 rounded-lg bg-surface-container-lowest border border-outline-variant/20 hover:bg-surface-container-high transition-colors">
+                <span className="material-symbols-outlined text-sm">chevron_right</span>
+                </button>
+                </div>
+                </div>
+            </div>
+
+
+
         </div>
     );
 };
