@@ -403,7 +403,9 @@ const AdminDashboard = () => {
                                 </td>
                             </tr>
                             {/* <!-- Order 4 --> */}
-                            <tr className="hover:bg-surface-container-low transition-colors">
+
+                            {
+                                [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((item, index) => <tr key={index} className="hover:bg-surface-container-low transition-colors">
                                 <td scope='row' className="px-6 py-4 font-bold text-sm text-primary">
                                     #ORD-93665
                                 </td>
@@ -421,14 +423,15 @@ const AdminDashboard = () => {
                                 </span>
                                 </td>
                                 <td scope='row' className="px-6 py-4 text-right">
-                                    <button className="p-1.5 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                    <Link to="" className="p-1.5 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                         <span className="material-symbols-outlined">visibility</span>
-                                    </button>
+                                    </Link>
                                     <button className="p-1.5 text-on-surface-variant hover:text-error hover:bg-error/10 rounded-lg transition-all ml-2">
                                         <span className="material-symbols-outlined">more_vert</span>
                                     </button>
                                 </td>
-                            </tr>
+                            </tr>)
+                            }
                         </tbody>
                     </table>
                 </div>
