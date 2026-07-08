@@ -205,7 +205,7 @@ const AdminDashboard = () => {
                 </div>
 
                 {/* <!-- Chat/Messages Widget --> */}
-                <div className="bg-surface-container-low rounded-xl flex flex-col overflow-hidden shadow-sm border border-outline-variant/10 transition-shadow hover:shadow-lg">
+                <div className="bg-surface-container-low rounded-xl flex flex-col overflow-hidden shadow-sm border  border-outline-variant/10 transition-shadow hover:shadow-lg">
                     <div className="p-6 bg-surface-container-lowest border-b border-outline-variant/10 flex justify-between items-center">
                         <h3 className="font-headline font-bold">Recent Messages</h3>
                         <span className="bg-primary text-on-primary text-[10px] px-2 py-0.5 rounded-full">4 New</span>
@@ -223,10 +223,14 @@ const AdminDashboard = () => {
                                 </div>
                                 <div className="flex-1 min-w-0">
                                     <div className="flex justify-between items-baseline">
-                                        <p className="text-sm font-bold truncate">User 1</p>
-                                        <span className="text-[10px] text-on-surface-variant">2m ago</span>
+                                        <Link>
+                                            <p className="text-sm font-bold truncate">User 1</p>
+                                        </Link>
+                                        <time>
+                                            <span className="text-[10px] text-on-surface-variant">2m ago</span>
+                                        </time>
                                     </div>
-                                    <p className="text-xs text-on-surface-variant truncate">Dear Benny Kitwa, I'am reaching out regarging...</p>
+                                    <p className="text-xs text-on-surface-variant truncate">Dear Benny Kitwa, I'am reaching out regarding...</p>
                                 </div>
                             </div>
                             {/* <!-- Message Item --> */}
@@ -238,8 +242,12 @@ const AdminDashboard = () => {
                                 </div>
                                 <div className="flex-1 min-w-0">
                                     <div className="flex justify-between items-baseline">
-                                        <p className="text-sm font-bold truncate">User 2 </p>
-                                        <span className="text-[10px] text-on-surface-variant">1h ago</span>
+                                        <Link>
+                                            <p className="text-sm font-bold truncate">User 2 </p>
+                                        </Link>
+                                        <time>
+                                            <span className="text-[10px] text-on-surface-variant">1h ago</span>
+                                        </time>
                                     </div>
                                     <p className="text-xs text-on-surface-variant truncate">Dear Kitwa, Please note that I have updated the stock for the...</p>
                                 </div>
@@ -253,8 +261,12 @@ const AdminDashboard = () => {
                                 </div>
                                 <div className="flex-1 min-w-0">
                                     <div className="flex justify-between items-baseline">
-                                        <p className="text-sm font-bold truncate">User 3</p>
-                                        <span className="text-[10px] text-on-surface-variant">3h ago</span>
+                                        <Link>
+                                             <p className="text-sm font-bold truncate">User 3</p>
+                                        </Link>
+                                        <time>
+                                            <span className="text-[10px] text-on-surface-variant">3h ago</span>
+                                        </time>
                                     </div>
                                     <p className="text-xs text-on-surface-variant truncate">Benny Kitwa, I'm following up regarding the order made last week is...</p>
                                 </div>
