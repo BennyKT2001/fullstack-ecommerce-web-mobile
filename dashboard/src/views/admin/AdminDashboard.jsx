@@ -289,7 +289,7 @@ const AdminDashboard = () => {
                     <button className="text-sm font-semibold text-primary hover:bg-surface-container-low px-4 py-2 rounded-lg transition-colors">
                         Export CSV
                     </button>
-                    <Link to="" className="text-sm font-semibold text-primary hover:bg-surface-container-low px-4 py-2 rounded-lg transition-colors">
+                    <Link to="orders" className="text-sm font-semibold text-primary hover:bg-surface-container-low px-4 py-2 rounded-lg transition-colors">
                         View All Orders
                     </Link>
                 </div>
