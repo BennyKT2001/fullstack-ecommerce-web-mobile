@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { HiOutlineClipboardList } from "react-icons/hi";
 
 const Order = () => {
 
@@ -45,6 +46,264 @@ const Order = () => {
                         </select>
                         <span className="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none">expand_more</span>
                     </div>
+                </div>
+            </div>
+
+            {/* <!-- Orders Table --> */}
+            {/* <!-- Data Table Container --> */}
+            <div className="bg-surface-container-lowest rounded-xl overflow-hidden custom-shadow">
+                <div className="overflow-x-auto">
+                    <table className="w-full text-left border-collapse">
+                        {/* <!-- Table Header */}
+                        <thead>
+                            <tr className="bg-surface-container-low/50">
+                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Order ID</th>
+                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Customer</th>
+                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Price</th>
+                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Payment Status</th>
+                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Order Status</th>
+                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10 text-right">Actions</th>
+                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Customer Orders</th>
+                            </tr>
+                        </thead>
+                        {/* <!-- Table Body --> */}
+                        <tbody className="divide-y divide-outline-variant/5">
+                            {/* <!-- Row 1 --> */}
+                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-on-surface">#ORD-94021</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <div className="flex items-center gap-3">
+                                        {/* <div className="w-8 h-8 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-bold text-xs">
+                                            AS
+                                        </div> */}
+                                        <div>
+                                            <p className="text-sm font-semibold text-on-surface">Alex Sterling</p>
+                                            <p className="text-xs text-on-surface-variant">alex.s@example.com</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-primary">ZAR 249.99</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                                        Completed
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                                        Delivered
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5 text-right">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                        <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined text-lg">visibility</span>
+                                        </Link>
+                                        {/* <button className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined text-lg">more_vert</span>
+                                        </button> */}
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5 text-left">
+                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                        <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                        </Link>
+                                    </div>
+                                </td>
+                            </tr>
+                            {/* <!-- Row 2 --> */}
+                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-on-surface">#ORD-94022</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <div className="flex items-center gap-3">
+                                        {/* <div className="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant font-bold text-xs">
+                                            MJ
+                                        </div> */}
+                                        <div>
+                                            <p className="text-sm font-semibold text-on-surface">Marcus Jensen</p>
+                                            <p className="text-xs text-on-surface-variant">m.jensen@example.com</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-primary">ZAR 1,120.00</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                                        Completed
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-surface-container-highest text-orange-800 bg-orange-100 text-on-surface-variant">
+                                        Pending
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5 text-right">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                        <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined text-lg">visibility</span>
+                                        </Link>
+                                        {/* <button className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined text-lg">more_vert</span>
+                                        </button> */}
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5 text-left">
+                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                        <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                        </Link>
+                                    </div>
+                                </td>
+                                </tr>
+                            {/* <!-- Row 3 --> */}
+                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-on-surface">#ORD-94023</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <div className="flex items-center gap-3">
+                                        {/* <div className="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed-variant font-bold text-xs">
+                                        LH</div> */}
+                                        <div>
+                                            <p className="text-sm font-semibold text-on-surface">Linda Hsu</p>
+                                            <p className="text-xs text-on-surface-variant">linda.hsu@web.com</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-primary">ZAR 45.50</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-error-container text-red-800 bg-red-100 text-on-error-container">
+                                        Failed
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-error-container/30 text-red-800 bg-red-50 text-error">
+                                        Cancelled
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5 text-right">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                        <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined text-lg">visibility</span>
+                                        </Link>
+                                        {/* <button className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined text-lg">more_vert</span>
+                                        </button>*/}
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5 text-left">
+                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                        <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                        </Link>
+                                    </div>
+                                </td>
+                            </tr>
+                            {/* <!-- Row 4 --> */}
+                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-on-surface">#ORD-94024</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <div className="flex items-center gap-3">
+                                        {/* <div className="w-8 h-8 rounded-full bg-secondary-fixed-dim flex items-center justify-center text-on-secondary-fixed-variant font-bold text-xs">
+                                            BT
+                                        </div> */}
+                                        <div>
+                                            <p className="text-sm font-semibold text-on-surface">Ben Thompson</p>
+                                            <p className="text-xs text-on-surface-variant">ben.t@corp.net</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-primary">ZAR 18.90</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                                        Completed
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                                        Delivered
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5 text-right">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                       <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined text-lg">visibility</span>
+                                        </Link>
+                                        {/* <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined text-lg">more_vert</span>
+                                        </Link> */}
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5 text-left">
+                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                        <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                        </Link>
+                                    </div>
+                                </td>
+                            </tr>
+                            {/* <!-- Row 5 --> */}
+                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-on-surface">#ORD-94025</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <div className="flex items-center gap-3">
+                                        {/* <div className="w-8 h-8 rounded-full bg-secondary-fixed-dim flex items-center justify-center text-on-secondary-fixed-variant font-bold text-xs">
+                                            SP
+                                        </div> */}
+                                        <div>
+                                            <p className="text-sm font-semibold text-on-surface">Sarah Parker</p>
+                                            <p className="text-xs text-on-surface-variant">s.parker@mail.com</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="font-headline font-bold text-primary">ZAR 156.45</span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                                        Completed
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5">
+                                    <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-secondary-fixed text-gray-800 bg-gray-200 text-on-secondary-fixed-variant">
+                                        Shipped
+                                    </span>
+                                </td>
+                                <td className="px-6 py-5 text-right">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                        <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined text-lg">visibility</span>
+                                        </Link>
+                                        {/* <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <HiOutlineClipboardList className="text-3xl text-gray-600 hover:text-primary transition-colors" />
+                                        </Link> */}
+                                    </div>
+                                </td>
+                                <td className="px-6 py-5 text-left">
+                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                        <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                        </Link>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
                 </div>
             </div>
         </div>
