@@ -2,14 +2,15 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { FaAnglesDown } from "react-icons/fa6";
 import { TbArrowsLeftDown } from "react-icons/tb";
+import Pagination from '../Pagination';
 
 
 
 const Order = () => {
 
-    const [page, setPage] = useState(1);
+    const [currentPage, setCurrentPage] = useState(1);
     const [searchValue, setSearchValue] = useState('');
-    const [perPage, setPerPage] = useState(10);
+    const [perPage, setPerPage] = useState(5);
     const [expandeOrder, setExpandeOrder] = useState(false);
     // const [state, setState] = useState(true);
 
@@ -73,7 +74,7 @@ const Order = () => {
                         {/* <!-- Table Body --> */}
                         <tbody className="divide-y divide-outline-variant/5">
                             {/* <!-- Row 1 --> */}
-                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                            <tr className="hover:bg-gray-200 transition-colors group">
                                 <td className="px-6 py-5">
                                     <span className="font-headline font-bold text-on-surface">#ORD-94021</span>
                                 </td>
@@ -174,7 +175,7 @@ const Order = () => {
                                 )}
 
                             {/* <!-- Row 2 --> */}
-                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                            <tr className="hover:bg-gray-200 transition-colors group">
                                 <td className="px-6 py-5">
                                     <span className="font-headline font-bold text-on-surface">#ORD-94022</span>
                                 </td>
@@ -221,7 +222,7 @@ const Order = () => {
                                 </td>
                                 </tr>
                             {/* <!-- Row 3 --> */}
-                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                            <tr className="hover:bg-gray-200 transition-colors group">
                                 <td className="px-6 py-5">
                                     <span className="font-headline font-bold text-on-surface">#ORD-94023</span>
                                 </td>
@@ -267,7 +268,7 @@ const Order = () => {
                                 </td>
                             </tr>
                             {/* <!-- Row 4 --> */}
-                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                            <tr className="hover:bg-gray-200 transition-colors group">
                                 <td className="px-6 py-5">
                                     <span className="font-headline font-bold text-on-surface">#ORD-94024</span>
                                 </td>
@@ -297,7 +298,7 @@ const Order = () => {
                                 </td>
                                 <td className="px-6 py-5 text-right">
                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
-                                       <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                        <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <span className="material-symbols-outlined text-lg">visibility</span>
                                         </Link>
                                         {/* <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
@@ -314,7 +315,7 @@ const Order = () => {
                                 </td>
                             </tr>
                             {/* <!-- Row 5 --> */}
-                            <tr className="hover:bg-surface-container-low/30 transition-colors group">
+                            <tr className="hover:bg-gray-200 transition-colors group">
                                 <td className="px-6 py-5">
                                     <span className="font-headline font-bold text-on-surface">#ORD-94025</span>
                                 </td>
@@ -363,6 +364,8 @@ const Order = () => {
                         </tbody>
                     </table>
                 </div>
+
+                <Pagination pageNumber={currentPage} setPageNumber={setCurrentPage} totalItems={100} perPage={perPage} showItem={3} />
             </div>
         </div>
     );
