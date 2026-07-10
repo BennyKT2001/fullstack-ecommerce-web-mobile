@@ -1,12 +1,17 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { HiOutlineClipboardList } from "react-icons/hi";
+import { FaAnglesDown } from "react-icons/fa6";
+import { TbArrowsLeftDown } from "react-icons/tb";
+
+
 
 const Order = () => {
 
     const [page, setPage] = useState(1);
     const [searchValue, setSearchValue] = useState('');
     const [perPage, setPerPage] = useState(10);
+    const [expandeOrder, setExpandeOrder] = useState(false);
+    const [state, setState] = useState(true);
 
     return (
         <div className="p-8 space-y-8 bg-gray-150 min-h-screen">
@@ -54,16 +59,16 @@ const Order = () => {
             <div className="bg-surface-container-lowest rounded-xl overflow-hidden custom-shadow">
                 <div className="overflow-x-auto">
                     <table className="w-full text-left border-collapse">
-                        {/* <!-- Table Header */}
+                        {/* <!-- Table Header --> */}
                         <thead>
                             <tr className="bg-surface-container-low/50">
-                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Order ID</th>
-                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Customer</th>
-                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Price</th>
-                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Payment Status</th>
-                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Order Status</th>
-                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10 text-right">Actions</th>
-                            <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Customer Orders</th>
+                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Order ID</th>
+                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Customer</th>
+                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Price</th>
+                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Payment Status</th>
+                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Order Status</th>
+                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10 text-right">Actions</th>
+                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Customer Orders</th>
                             </tr>
                         </thead>
                         {/* <!-- Table Body --> */}
@@ -108,13 +113,67 @@ const Order = () => {
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                         <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
-                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                            <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
                                     </div>
                                 </td>
                             </tr>
+
+                            {state && (
+                                    <tr className="border-b border-outline-variant/10 bg-gray-500 hover:bg-surface-container-low/30 transition-colors">
+
+                                        <td className="px-6 py-5">
+                                            <span className="font-headline font-bold text-on-surface">
+                                                #ORD-94021-SELLER-01
+                                            </span>
+                                        </td>
+
+                                        <td className="px-6 py-5">
+                                            <div>
+                                                <p className="text-sm font-semibold text-on-surface">
+                                                    TechWorld Store
+                                                </p>
+                                                <p className="text-xs text-on-surface-variant">
+                                                    Seller Order
+                                                </p>
+                                            </div>
+                                        </td>
+
+                                        <td className="px-6 py-5">
+                                            <span className="font-headline font-bold text-primary">
+                                                ZAR 120.00
+                                            </span>
+                                        </td>
+
+                                        <td className="px-6 py-5">
+                                            <span className="inline-flex px-2.5 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                                                Completed
+                                            </span>
+                                        </td>
+
+                                        <td className="px-6 py-5">
+                                            <span className="inline-flex px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800">
+                                                Delivered
+                                            </span>
+                                        </td>
+
+                                        <td className="px-6 py-5 text-right">
+                                            <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                                <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                                    <span className="material-symbols-outlined text-lg">visibility</span>
+                                                </Link>
+                                            </div>
+                                        </td>
+
+                                        <td>
+
+                                        </td>
+
+                                    </tr>
+                                )}
+
                             {/* <!-- Row 2 --> */}
                             <tr className="hover:bg-surface-container-low/30 transition-colors group">
                                 <td className="px-6 py-5">
@@ -155,9 +214,9 @@ const Order = () => {
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                         <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
-                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                            <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
                                     </div>
                                 </td>
@@ -201,9 +260,9 @@ const Order = () => {
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                         <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
-                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                            <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
                                     </div>
                                 </td>
@@ -248,9 +307,9 @@ const Order = () => {
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                         <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
-                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                            <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
                                     </div>
                                 </td>
@@ -290,14 +349,14 @@ const Order = () => {
                                             <span className="material-symbols-outlined text-lg">visibility</span>
                                         </Link>
                                         {/* <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
-                                            <HiOutlineClipboardList className="text-3xl text-gray-600 hover:text-primary transition-colors" />
+                                            <FaAnglesDown className="text-3xl text-gray-600 hover:text-primary transition-colors" />
                                         </Link> */}
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-start gap-2 opacity-100 transition-opacity">
+                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                         <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
-                                            <HiOutlineClipboardList className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
+                                            <TbArrowsLeftDown className="text-2xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
                                     </div>
                                 </td>
