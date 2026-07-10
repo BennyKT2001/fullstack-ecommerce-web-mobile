@@ -3,6 +3,9 @@ import { Link } from 'react-router-dom';
 import { FaAnglesDown } from "react-icons/fa6";
 import { TbArrowsLeftDown } from "react-icons/tb";
 import Pagination from '../Pagination';
+import { FaHandHoldingUsd } from "react-icons/fa";
+import { GrCurrency } from "react-icons/gr";
+import { FaMoneyCheckAlt } from "react-icons/fa";
 
 
 
@@ -24,12 +27,12 @@ const Order = () => {
                         Total of <span className="font-bold text-blue-600 text-primary">1,240</span> orders processed this month.
                     </p>
                 </div>
-                <div className="flex gap-3">
-                    <button className="flex items-center gap-2 px-5 py-2.5 bg-surface-container-lowest text-on-surface-variant font-bold rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95">
+                <div className="flex items-center gap-3">
+                    <button className="flex bg-white items-center gap-2 px-5 py-2.5 bg-surface-container-lowest text-on-surface-variant font-bold rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95">
                         <span className="material-symbols-outlined text-lg">file_download</span>
                         Export
                     </button>
-                    <button className="flex items-center gap-2 px-5 py-2.5 bg-primary text-on-primary font-bold rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95">
+                    <button className="flex bg-blue-800 items-center text-white gap-2 px-5 py-2.5 bg-primary text-on-primary font-bold rounded-xl shadow-md hover:shadow-lg transition-all active:scale-95">
                         <span className="material-symbols-outlined text-lg">add</span>
                         Create Order
                     </button>
@@ -39,9 +42,9 @@ const Order = () => {
             <div className="flex flex-col md:flex-row items-center justify-between gap-4 mb-6">
                 <div className="relative w-full md:w-80 group">
                     <span className="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant group-focus-within:text-primary transition-colors">search</span>
-                    <input className="w-full pl-12 pr-4 py-3 bg-surface-container-lowest border-none rounded-xl text-sm focus:ring-2 focus:ring-primary/10 custom-shadow transition-all" placeholder="Search orders..." type="text"/>
+                    <input className="w-full pl-12 bg-white pr-4 py-3 bg-surface-container-lowest border-none rounded-xl text-sm focus:ring-2 focus:ring-primary/10 custom-shadow transition-all" placeholder="Search orders..." type="text"/>
                 </div>
-                <div className="flex items-center gap-3 w-full md:w-auto">
+                <div className="flex bg-white items-center gap-3 w-full md:w-auto">
                     <div className="relative w-full md:w-35 rounded-xl shadow-md focus:shadow-lg hover:shadow-lg transition-all active:scale-95">
                         <select onChange={(e) => (setPerPage(parseInt(e.target.value)))} className="w-full pl-4 pr-10 py-3 text-center bg-surface-container-lowest border-none rounded-xl text-sm appearance-none focus:ring-2 focus:ring-primary/10 custom-shadow cursor-pointer font-medium text-on-surface-variant">
                             <option value='5'>5</option>
@@ -56,7 +59,7 @@ const Order = () => {
             </div>
 
             {/* <!-- Data Table Container for Orders --> */}
-            <div className="bg-surface-container-lowest rounded-xl overflow-hidden custom-shadow">
+            <div className="bg-surface-container-lowest rounded-xl bg-white overflow-hidden custom-shadow">
                 <div className="overflow-x-auto">
                     <table className="w-full text-left border-collapse">
                         {/* <!-- Table Header --> */}
@@ -367,6 +370,44 @@ const Order = () => {
 
                 <Pagination pageNumber={currentPage} setPageNumber={setCurrentPage} totalItems={100} perPage={perPage} showItem={2} />
             </div>
+
+            {/* <!-- Dashboard Insights Widget Section --> */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-8">
+                <div className="bg-white p-6 rounded-xl custom-shadow shadow-xl/30 flex items-start gap-4">
+                    <div className="p-3 bg-blue-100 rounded-xl text-primary">
+                        <span className="material-symbols-outlined text-3xl">trending_up</span>
+                    </div>
+                    <div>
+                        <p className="text-sm font-medium text-on-surface-variant mb-1">Average Order Value</p>
+                        <h3 className="text-2xl font-headline font-extrabold text-on-surface">$128.40</h3>
+                        <p className="text-xs text-green-600 font-bold mt-1 flex items-center gap-1">
+                            <span className="material-symbols-outlined text-sm">arrow_upward</span> 12% vs last month
+                        </p>
+                    </div>
+                </div>
+                <div className="bg-white p-6 rounded-xl custom-shadow shadow-xl/30 flex items-start gap-4">
+                    <div className="p-3 bg-[#F0E68C] rounded-xl text-tertiary">
+                        <span className="material-symbols-outlined text-3xl">hourglass_empty</span>
+                    </div>
+                    <div>
+                        <p className="text-sm font-medium text-on-surface-variant mb-1">Pending Fulfillment</p>
+                        <h3 className="text-2xl font-headline font-extrabold text-on-surface">42</h3>
+                        <p className="text-xs text-on-surface-variant font-medium mt-1">Requires attention today</p>
+                    </div>
+                </div>
+                <div className="bg-blue-800 p-6 rounded-xl shadow-xl/30 shadow-primary/20 flex items-start gap-4 text-on-primary overflow-hidden relative">
+                    <div className="relative z-10">
+                        <p className="text-sm font-medium text-amber-50 opacity-80 mb-1">Net Revenue</p>
+                        <h3 className="text-2xl font-headline text-white font-extrabold">$84,392.00</h3>
+                        <p className="text-xs font-medium text-white opacity-80 mt-1">Updated 5 mins ago</p>
+                    </div>
+                    <div className="absolute -right-4 -bottom-4 opacity-10">
+                        {/* <span className="material-symbols-outlined text-9xl">payments</span> */}
+                        <FaMoneyCheckAlt className="text-9xl text-amber-50" />
+                    </div>
+                </div>
+            </div>
+
         </div>
     );
 };
