@@ -365,7 +365,7 @@ const Order = () => {
                     </table>
                 </div>
 
-                <Pagination pageNumber={currentPage} setPageNumber={setCurrentPage} totalItems={100} perPage={perPage} showItem={3} />
+                <Pagination pageNumber={currentPage} setPageNumber={setCurrentPage} totalItems={100} perPage={perPage} showItem={2} />
             </div>
         </div>
     );
