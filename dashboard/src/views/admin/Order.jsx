@@ -11,7 +11,7 @@ const Order = () => {
     const [searchValue, setSearchValue] = useState('');
     const [perPage, setPerPage] = useState(10);
     const [expandeOrder, setExpandeOrder] = useState(false);
-    const [state, setState] = useState(true);
+    // const [state, setState] = useState(true);
 
     return (
         <div className="p-8 space-y-8 bg-gray-150 min-h-screen">
@@ -54,8 +54,7 @@ const Order = () => {
                 </div>
             </div>
 
-            {/* <!-- Orders Table --> */}
-            {/* <!-- Data Table Container --> */}
+            {/* <!-- Data Table Container for Orders --> */}
             <div className="bg-surface-container-lowest rounded-xl overflow-hidden custom-shadow">
                 <div className="overflow-x-auto">
                     <table className="w-full text-left border-collapse">
@@ -113,16 +112,16 @@ const Order = () => {
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
-                                        <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                        <button onClick={() => setExpandeOrder(!expandeOrder)} className="p-2 items-center text-on-surface-variant cursor-pointer hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
-                                        </Link>
+                                        </button>
                                     </div>
                                 </td>
                             </tr>
 
-                            {state && (
-                                    <tr className="border-b border-outline-variant/10 bg-gray-500 hover:bg-surface-container-low/30 transition-colors">
+                            {expandeOrder && (
+                                    <tr className="border-b border-outline-variant/10 bg-blue-100 hover:bg-surface-container-low/30 transition-colors">
 
                                         <td className="px-6 py-5">
                                             <span className="font-headline font-bold text-on-surface">
@@ -160,11 +159,11 @@ const Order = () => {
                                         </td>
 
                                         <td className="px-6 py-5 text-right">
-                                            <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                            {/* <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                                 <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                                     <span className="material-symbols-outlined text-lg">visibility</span>
                                                 </Link>
-                                            </div>
+                                            </div> */}
                                         </td>
 
                                         <td>
@@ -214,7 +213,7 @@ const Order = () => {
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                         <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
@@ -260,7 +259,7 @@ const Order = () => {
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                         <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
@@ -307,7 +306,7 @@ const Order = () => {
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                         <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
@@ -354,7 +353,7 @@ const Order = () => {
                                     </div>
                                 </td>
                                 <td className="px-6 py-5 text-left">
-                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
+                                    <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
                                         <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <TbArrowsLeftDown className="text-2xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>

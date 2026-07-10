@@ -406,30 +406,30 @@ const AdminDashboard = () => {
 
                             {
                                 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((item, index) => <tr key={index} className="hover:bg-surface-container-low transition-colors">
-                                <td scope='row' className="px-6 py-4 font-bold text-sm text-primary">
-                                    #ORD-93665
-                                </td>
-                                <td scope='row' className="px-6 py-4 text-sm font-medium">
-                                    ZAR 42.00
-                                </td>
-                                <td scope='row' className="px-6 py-4">
-                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[11px] font-bold">
-                                    <span className="w-1.5 h-1.5 rounded-full bg-green-600"></span> Completed
-                                </span>
-                                </td>
-                                <td scope='row' className="px-6 py-4">
-                                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-[11px] font-bold">
-                                    <span className="w-1.5 h-1.5 rounded-full bg-blue-600"></span> Delivered
-                                </span>
-                                </td>
-                                <td scope='row' className="px-6 py-4 text-right">
-                                    <Link to="" className="p-1.5 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
-                                        <span className="material-symbols-outlined">visibility</span>
-                                    </Link>
-                                    <button className="p-1.5 text-on-surface-variant hover:text-error hover:bg-error/10 rounded-lg transition-all ml-2">
-                                        <span className="material-symbols-outlined">more_vert</span>
-                                    </button>
-                                </td>
+                                    <td scope='row' className="px-6 py-4 font-bold text-sm text-primary">
+                                        #ORD-93665
+                                    </td>
+                                    <td scope='row' className="px-6 py-4 text-sm font-medium">
+                                        ZAR 42.00
+                                    </td>
+                                    <td scope='row' className="px-6 py-4">
+                                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[11px] font-bold">
+                                        <span className="w-1.5 h-1.5 rounded-full bg-green-600"></span> Completed
+                                    </span>
+                                    </td>
+                                    <td scope='row' className="px-6 py-4">
+                                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-[11px] font-bold">
+                                        <span className="w-1.5 h-1.5 rounded-full bg-blue-600"></span> Delivered
+                                    </span>
+                                    </td>
+                                    <td scope='row' className="px-6 py-4 text-right">
+                                        <Link to="" className="p-1.5 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                            <span className="material-symbols-outlined">visibility</span>
+                                        </Link>
+                                        <button className="p-1.5 text-on-surface-variant hover:text-error hover:bg-error/10 rounded-lg transition-all ml-2">
+                                            <span className="material-symbols-outlined">more_vert</span>
+                                        </button>
+                                    </td>
                             </tr>)
                             }
                         </tbody>
