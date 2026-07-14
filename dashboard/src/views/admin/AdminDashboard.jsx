@@ -34,7 +34,7 @@ const AdminDashboard = () => {
                 background: 'transparent',
                 toolbar: {
                     show: true,
-                     tools: {
+                    tools: {
                         download: true,
                         selection: true,
                         zoom: true,
@@ -87,13 +87,13 @@ const AdminDashboard = () => {
                     }
                 }
             }],
-             tooltip: {
+            tooltip: {
                 theme: 'dark',
                 marker: {
                     show: true,
                     radius: 3
                 }
-             }
+            }
         }
     }
 
@@ -262,7 +262,7 @@ const AdminDashboard = () => {
                                 <div className="flex-1 min-w-0">
                                     <div className="flex justify-between items-baseline">
                                         <Link>
-                                             <p className="text-sm font-bold truncate">User 3</p>
+                                            <p className="text-sm font-bold truncate">User 3</p>
                                         </Link>
                                         <time>
                                             <span className="text-[10px] text-on-surface-variant">3h ago</span>

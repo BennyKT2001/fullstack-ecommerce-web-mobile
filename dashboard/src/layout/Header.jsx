@@ -14,7 +14,7 @@ const Header = ({showSidebar, setShowSidebar}) => {
                 <div className="hidden md:block flex-1 max-w-xl">
                     <div className="relative flex items-center">
                         <span className="material-symbols-outlined absolute left-4 text-on-surface-variant">search</span>
-                        <input className="w-full pl-12 pr-4 py-2.5 bg-surface-container-high border-none rounded-xl text-on-surface bg-gray-200 placeholder:text-on-surface-variant/60 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Search orders, sellers, or products..." type="text" name="search"/>
+                        <input className="w-full pl-12 pr-4 py-2.5 bg-surface-container-high border-none rounded-xl text-on-surface bg-white placeholder:text-on-surface-variant/60 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all" placeholder="Search orders, sellers, or products..." type="text" name="search"/>
                     </div>
                 </div>
                 {/* <!-- Trailing Actions --> */}
