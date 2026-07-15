@@ -29,11 +29,11 @@ const Pagination = ({ pageNumber, setPageNumber, totalItems, perPage, showItem }
     }
 
     return (
-        <div class="px-6 py-4 flex items-center justify-between border-t border-outline-variant/10">
-            <p class="text-sm text-on-surface-variant font-medium">
+        <div class="px-6 py-4 flex items-center justify-between border-outline-variant/10">
+            {/* <p class="text-sm text-on-surface-variant font-medium">
                 Showing <span class="text-on-surface text-blue-600 font-bold">1-10</span> of 
                 <span class="text-on-surface text-blue-600 font-bold"> 1,240</span> orders
-            </p>
+            </p> */}
             <div class="flex items-center gap-2">
 
                 {/* <!-- Previous Button Functionality --> */}

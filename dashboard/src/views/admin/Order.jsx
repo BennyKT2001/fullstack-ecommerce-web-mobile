@@ -318,7 +318,7 @@ const Order = () => {
                                 </td>
                             </tr>
                             {/* <!-- Row 5 --> */}
-                            <tr className="hover:bg-gray-200 transition-colors group">
+                            <tr className="hover:bg-gray-200 border-b border-outline-variant transition-colors group">
                                 <td className="px-6 py-5">
                                     <span className="font-headline font-bold text-on-surface">#ORD-94025</span>
                                 </td>
