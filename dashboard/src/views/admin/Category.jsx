@@ -152,26 +152,6 @@ const Category = () => {
                         </div>
                         {/* <!-- Pagination Info --> */}
                         <div className="p-6 flex items-center justify-between border-t border-outline-variant/10">
-                            {/* <p className="text-sm font-medium text-on-surface-variant">
-                                Showing <span className="font-bold text-on-surface">4</span> of <span className="font-bold text-on-surface">48</span> categories
-                            </p> */}
-                            {/* <div className="flex items-center gap-2">
-                                <button className="w-8 h-8 flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-container-high transition-colors">
-                                    <span className="material-symbols-outlined text-[18px]" data-icon="chevron_left">chevron_left</span>
-                                </button>
-                                <button className="w-8 h-8 flex items-center justify-center rounded-lg bg-primary text-on-primary font-bold text-xs">
-                                    1
-                                </button>
-                                <button className="w-8 h-8 flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-container-high transition-colors text-xs font-bold">
-                                    2
-                                </button>
-                                <button className="w-8 h-8 flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-container-high transition-colors text-xs font-bold">
-                                    3
-                                </button>
-                                <button className="w-8 h-8 flex items-center justify-center rounded-lg border border-outline-variant/20 hover:bg-surface-container-high transition-colors">
-                                    <span className="material-symbols-outlined text-[18px]" data-icon="chevron_right">chevron_right</span>
-                                </button>
-                            </div> */}
 
                             <Pagination pageNumber={currentPage} setPageNumber={setCurrentPage} totalItems={100} perPage={perPage} showItem={1} />
 
