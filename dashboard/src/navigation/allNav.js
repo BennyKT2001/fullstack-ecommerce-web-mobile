@@ -46,7 +46,7 @@ export const allNav = [
         title: "Payment Requests",
         icon: React.createElement(MdPayment, { size: 20 }),
         role: 'admin',
-        path: "/admin/dashboard/payment-requests",
+        path: "/admin/dashboard/payment-request",
     },
     {
         id: 6,
