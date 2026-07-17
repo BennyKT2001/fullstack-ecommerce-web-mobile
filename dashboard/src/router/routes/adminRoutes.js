@@ -5,6 +5,7 @@ const AdminOrder = lazy(() => import('../../views/admin/Order'))
 const AdminCategory = lazy(() => import('../../views/admin/Category'))
 const AdminSeller = lazy(() => import('../../views/admin/Seller'))
 const PaymentRequest = lazy(() => import('../../views/admin/PaymentRequest'))
+const DeactivateSeller = lazy(() => import('../../views/admin/DeactivateSeller'))
 
 export const adminRoutes = [
     {
@@ -30,6 +31,11 @@ export const adminRoutes = [
     {
         path: 'admin/dashboard/payment-request',
         element: React.createElement(PaymentRequest),
+        role: 'admin' //! This is for role-based access control, only admin can access this route.
+    },
+    {
+        path: 'admin/dashboard/deactivate-seller',
+        element: React.createElement(DeactivateSeller),
         role: 'admin' //! This is for role-based access control, only admin can access this route.
     }
 ]
