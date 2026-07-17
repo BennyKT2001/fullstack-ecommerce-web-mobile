@@ -41,16 +41,16 @@ const Seller = () => {
                     <div className="overflow-x-auto">
                     <table className="w-full text-left border-collapse">
                     <thead>
-                        <tr className="bg-blue-800">
-                        <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-white">No</th>
-                        <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-white">Image</th>
-                        <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-white">Name</th>
-                        <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-white">Shop Name</th>
-                        <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-white">Payment Status</th>
-                        <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-white">Email</th>
-                        <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-white">Region</th>
-                        <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-white">District</th>
-                        <th className="px-6 py-4 text-xs font-bold uppercase tracking-wider text-white">Action</th>
+                        <tr className="bg-blue-800 text-white uppercase tracking-wider font-bold">
+                            <th className="px-6 py-4 text-xs">No</th>
+                            <th className="px-6 py-4 text-xs">Image</th>
+                            <th className="px-6 py-4 text-xs">Name</th>
+                            <th className="px-6 py-4 text-xs">Shop Name</th>
+                            <th className="px-6 py-4 text-xs">Payment Status</th>
+                            <th className="px-6 py-4 text-xs">Email</th>
+                            <th className="px-6 py-4 text-xs">Region</th>
+                            <th className="px-6 py-4 text-xs">District</th>
+                            <th className="px-6 py-4 text-xs ">Action</th>
                         </tr>
                     </thead>
                     <tbody className="divide-y bg-white divide-surface-container-low">
