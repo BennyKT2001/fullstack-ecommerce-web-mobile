@@ -11,7 +11,7 @@ const PaymentRequest = () => {
 
     return (
         <div className="p-8 space-y-8 bg-gray-150 min-h-screen">
-            <div className="p-8 space-y-8">
+            <div className="space-y-8">
                 {/* <!-- Header Section --> */}
                 <div className="flex justify-between items-end">
                     <div className="space-y-1">
@@ -70,7 +70,7 @@ const PaymentRequest = () => {
                             </thead>
                             <tbody className="divide-y border-t divide-surface-container-high">
                                 {/* <!-- Row 1 --> */}
-                                <tr className="hover:bg-surface-container-low transition-colors group">
+                                <tr className="hover:bg-gray-200 transition-colors group">
                                     <td className="px-6 py-5 text-sm font-medium text-on-surface">#WR-2940</td>
                                     <td className="px-6 py-5 text-sm font-bold text-on-surface">$1,200.00</td>
                                     <td className="px-6 py-5">
@@ -86,7 +86,7 @@ const PaymentRequest = () => {
                                     </td>
                                 </tr>
                                 {/* <!-- Row 2 --> */}
-                                <tr className="hover:bg-surface-container-low transition-colors group">
+                                <tr className="hover:bg-gray-200 transition-colors group">
                                     <td className="px-6 py-5 text-sm font-medium text-on-surface">#WR-2939</td>
                                     <td className="px-6 py-5 text-sm font-bold text-on-surface">$4,500.00</td>
                                     <td className="px-6 py-5">
@@ -102,7 +102,7 @@ const PaymentRequest = () => {
                                     </td>
                                 </tr>
                                 {/* <!-- Row 3 --> */}
-                                <tr className="hover:bg-surface-container-low transition-colors group">
+                                <tr className="hover:bg-gray-200 transition-colors group">
                                     <td className="px-6 py-5 text-sm font-medium text-on-surface">#WR-2938</td>
                                     <td className="px-6 py-5 text-sm font-bold text-on-surface">$750.25</td>
                                     <td className="px-6 py-5">
@@ -118,7 +118,7 @@ const PaymentRequest = () => {
                                     </td>
                                 </tr>
                                 {/* <!-- Row 4 --> */}
-                                <tr className="hover:bg-surface-container-low transition-colors group">
+                                <tr className="hover:bg-gray-200 transition-colors group">
                                     <td className="px-6 py-5 text-sm font-medium text-on-surface">#WR-2937</td>
                                     <td className="px-6 py-5 text-sm font-bold text-on-surface">$12,800.00</td>
                                     <td className="px-6 py-5">

@@ -64,7 +64,7 @@ const Order = () => {
                     <table className="w-full text-left border-collapse">
                         {/* <!-- Table Header --> */}
                         <thead>
-                            <tr className="bg-surface-container-low/50">
+                            <tr className="bg-blue-800 text-white">
                                 <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Order ID</th>
                                 <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Customer</th>
                                 <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Price</th>
