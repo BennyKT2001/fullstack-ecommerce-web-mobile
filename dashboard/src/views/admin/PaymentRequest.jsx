@@ -35,14 +35,14 @@ const PaymentRequest = () => {
                     <div className="bg-white p-6 rounded-xl space-y-2 custom-shadow shadow-xl/30">
                         <p className="text-sm text-gray-500 font-medium text-on-surface-variant">Total Pending</p>
                         <div className="flex items-baseline gap-2">
-                            <h3 className="text-2xl font-bold font-headline">$24,500.00</h3>
+                            <h3 className="text-2xl font-bold font-headline">ZAR 24,500.00</h3>
                             <span className="text-xs font-bold text-orange-800 px-2 py-0.5 bg-orange-100 rounded-full">12 Requests</span>
                         </div>
                     </div>
                     <div className="bg-white p-6 rounded-xl space-y-2 custom-shadow shadow-xl/30">
                         <p className="text-sm text-gray-500 font-medium text-on-surface-variant">Approved Today</p>
                         <div className="flex items-baseline gap-2">
-                            <h3 className="text-2xl font-bold font-headline">$8,230.50</h3>
+                            <h3 className="text-2xl font-bold font-headline">ZAR 8,230.50</h3>
                             <span className="text-xs font-bold text-blue-800 px-2 py-0.5 bg-blue-100 rounded-full">+4.2%</span>
                         </div>
                     </div>
@@ -72,7 +72,7 @@ const PaymentRequest = () => {
                                 {/* <!-- Row 1 --> */}
                                 <tr className="hover:bg-gray-200 transition-colors group">
                                     <td className="px-6 py-5 text-sm font-medium text-on-surface">#WR-2940</td>
-                                    <td className="px-6 py-5 text-sm font-bold text-on-surface">$1,200.00</td>
+                                    <td className="px-6 py-5 text-sm font-bold text-on-surface">ZAR 1,200.00</td>
                                     <td className="px-6 py-5">
                                         <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-orange-100 text-orange-800">
                                             Pending
@@ -88,7 +88,7 @@ const PaymentRequest = () => {
                                 {/* <!-- Row 2 --> */}
                                 <tr className="hover:bg-gray-200 transition-colors group">
                                     <td className="px-6 py-5 text-sm font-medium text-on-surface">#WR-2939</td>
-                                    <td className="px-6 py-5 text-sm font-bold text-on-surface">$4,500.00</td>
+                                    <td className="px-6 py-5 text-sm font-bold text-on-surface">ZAR 4,500.00</td>
                                     <td className="px-6 py-5">
                                         <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800">
                                             Approved
@@ -104,7 +104,7 @@ const PaymentRequest = () => {
                                 {/* <!-- Row 3 --> */}
                                 <tr className="hover:bg-gray-200 transition-colors group">
                                     <td className="px-6 py-5 text-sm font-medium text-on-surface">#WR-2938</td>
-                                    <td className="px-6 py-5 text-sm font-bold text-on-surface">$750.25</td>
+                                    <td className="px-6 py-5 text-sm font-bold text-on-surface">ZAR 750.25</td>
                                     <td className="px-6 py-5">
                                         <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-red-100 text-red-800">
                                             Rejected
@@ -120,7 +120,7 @@ const PaymentRequest = () => {
                                 {/* <!-- Row 4 --> */}
                                 <tr className="hover:bg-gray-200 transition-colors group">
                                     <td className="px-6 py-5 text-sm font-medium text-on-surface">#WR-2937</td>
-                                    <td className="px-6 py-5 text-sm font-bold text-on-surface">$12,800.00</td>
+                                    <td className="px-6 py-5 text-sm font-bold text-on-surface">ZAR 12,800.00</td>
                                     <td className="px-6 py-5">
                                         <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-orange-100 text-orange-800">
                                             Pending

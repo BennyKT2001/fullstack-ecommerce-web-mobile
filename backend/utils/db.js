@@ -12,4 +12,4 @@ const connectDB = async () => {
 
 export default connectDB;
 
-//! This utility function connects to MongoDB using Mongoose. It reads the connection URI from the environment variables and logs a success message if the connection is successful, or an error message if it fails.
+//* Connecting to the MongoDB database using Mongoose.

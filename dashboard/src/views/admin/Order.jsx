@@ -379,7 +379,7 @@ const Order = () => {
                     </div>
                     <div>
                         <p className="text-sm font-medium text-on-surface-variant mb-1">Average Order Value</p>
-                        <h3 className="text-2xl font-headline font-extrabold text-on-surface">$128.40</h3>
+                        <h3 className="text-2xl font-headline font-extrabold text-on-surface">ZAR 128.40</h3>
                         <p className="text-xs text-green-600 font-bold mt-1 flex items-center gap-1">
                             <span className="material-symbols-outlined text-sm">arrow_upward</span> 12% vs last month
                         </p>
@@ -398,7 +398,7 @@ const Order = () => {
                 <div className="bg-blue-800 p-6 rounded-xl shadow-xl/30 shadow-primary/20 flex items-start gap-4 text-on-primary overflow-hidden relative">
                     <div className="relative z-10">
                         <p className="text-sm font-medium text-amber-50 opacity-80 mb-1">Net Revenue</p>
-                        <h3 className="text-2xl font-headline text-white font-extrabold">$84,392.00</h3>
+                        <h3 className="text-2xl font-headline text-white font-extrabold">ZAR 84,392.00</h3>
                         <p className="text-xs font-medium text-white opacity-80 mt-1">Updated 5 mins ago</p>
                     </div>
                     <div className="absolute -right-4 -bottom-4 opacity-10">

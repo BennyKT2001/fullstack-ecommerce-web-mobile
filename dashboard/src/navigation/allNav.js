@@ -60,7 +60,7 @@ export const allNav = [
         title: "Sellers Request",
         icon: React.createElement(BiSolidUserVoice, { size: 20 }),
         role: 'admin',
-        path: "/admin/dashboard/sellers-request",
+        path: "/admin/dashboard/seller-request",
     },
     {
         id: 8,

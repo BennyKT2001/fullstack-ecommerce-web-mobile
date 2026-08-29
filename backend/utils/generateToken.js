@@ -6,3 +6,5 @@ const generateToken = async (data) => {
 }
 
 export default generateToken;
+
+// This function generates a JSON Web Token (JWT) using the provided data and a secret key. The token is set to expire in 2 days.
