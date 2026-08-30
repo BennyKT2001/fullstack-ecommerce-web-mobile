@@ -61,11 +61,11 @@ const PaymentRequest = () => {
                         <table className="w-full text-left border-collapse">
                             <thead>
                                 <tr className="bg-blue-800 text-white uppercase">
-                                    <th className="px-6 py-4 text-sm font-bold text-on-surface-variant font-headline first:rounded-tl-xl">No</th>
-                                    <th className="px-6 py-4 text-sm font-bold text-on-surface-variant font-headline">Amount</th>
-                                    <th className="px-6 py-4 text-sm font-bold text-on-surface-variant font-headline">Status</th>
-                                    <th className="px-6 py-4 text-sm font-bold text-on-surface-variant font-headline">Date</th>
-                                    <th className="px-6 py-4 text-sm font-bold text-on-surface-variant font-headline last:rounded-tr-xl">Action</th>
+                                    <th className="px-6 py-4 text-sm font-bold font-headline first:rounded-tl-xl">No</th>
+                                    <th className="px-6 py-4 text-sm font-bold font-headline">Amount</th>
+                                    <th className="px-6 py-4 text-sm font-bold font-headline">Status</th>
+                                    <th className="px-6 py-4 text-sm font-bold font-headline">Date</th>
+                                    <th className="px-6 py-4 text-sm font-bold font-headline last:rounded-tr-xl">Action</th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y border-t divide-surface-container-high">

@@ -123,7 +123,7 @@ const AdminDashboard = () => {
                     </div>
                     <div>
                         <p className="text-xs font-bold text-on-surface-variant uppercase tracking-wider">Total Sales</p>
-                        <h4 className="text-xl font-extrabold text-on-surface">R 124,500</h4>
+                        <h4 className="text-xl font-extrabold text-on-surface">ZAR 124,500</h4>
                     </div>
                 </div>
                 {/* <!-- TOTAL PRODUCTS --> */}
@@ -158,7 +158,7 @@ const AdminDashboard = () => {
                     </div>
                     <div>
                         <p className="text-xs font-bold text-on-surface-variant uppercase tracking-wider">Total Orders</p>
-                        <h4 className="text-xl font-extrabold text-on-surface">R 45,200</h4>
+                        <h4 className="text-xl font-extrabold text-on-surface">ZAR 45,200</h4>
                     </div>
                 </div>
             </div>
@@ -296,20 +296,20 @@ const AdminDashboard = () => {
                 <div className="overflow-x-auto">
                     <table className="w-full text-left border-collapse">
                         <thead>
-                            <tr className="bg-surface-container-low/50">
-                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant">
+                            <tr className="bg-blue-800 text-on-primary">
+                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest">
                                     Order ID
                                 </th>
-                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant">
+                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest">
                                     Price
                                 </th>
-                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant">
+                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest">
                                     Payment Status
                                 </th>
-                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant">
+                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest">
                                     Order Status
                                 </th>
-                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant text-right">
+                                <th scope='col' className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-right">
                                     Actions
                                 </th>
                             </tr>

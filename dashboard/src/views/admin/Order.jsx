@@ -65,13 +65,13 @@ const Order = () => {
                         {/* <!-- Table Header --> */}
                         <thead>
                             <tr className="bg-blue-800 text-white">
-                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Order ID</th>
-                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Customer</th>
-                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Price</th>
-                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Payment Status</th>
-                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Order Status</th>
-                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10 text-right">Actions</th>
-                                <th className="px-6 py-4 text-xs font-bold text-on-surface-variant uppercase tracking-widest border-b border-outline-variant/10">Customer Orders</th>
+                                <th className="px-6 py-4 text-xs font-bold uppercase tracking-widest border-b border-outline-variant/10">Order ID</th>
+                                <th className="px-6 py-4 text-xs font-bold uppercase tracking-widest border-b border-outline-variant/10">Customer</th>
+                                <th className="px-6 py-4 text-xs font-bold uppercase tracking-widest border-b border-outline-variant/10">Price</th>
+                                <th className="px-6 py-4 text-xs font-bold uppercase tracking-widest border-b border-outline-variant/10">Payment Status</th>
+                                <th className="px-6 py-4 text-xs font-bold uppercase tracking-widest border-b border-outline-variant/10">Order Status</th>
+                                <th className="px-6 py-4 text-xs font-bold uppercase tracking-widest border-b border-outline-variant/10 text-right">Actions</th>
+                                <th className="px-6 py-4 text-xs font-bold uppercase tracking-widest border-b border-outline-variant/10">Customer Orders</th>
                             </tr>
                         </thead>
                         {/* <!-- Table Body --> */}

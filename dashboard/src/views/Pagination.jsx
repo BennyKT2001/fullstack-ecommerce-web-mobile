@@ -20,7 +20,7 @@ const Pagination = ({ pageNumber, setPageNumber, totalItems, perPage, showItem }
         const btns = [];
         for (let i = startPage; i <= endPage; i++) {
             btns.push(
-                <button key={i} class={`w-10 h-10 cursor-pointer flex items-center justify-center rounded-xl ${pageNumber === i ? 'bg-primary text-blue-600 shadow-sm shadow-indigo-100 font-bold' : 'text-on-surface-variant hover:bg-surface-container-low transition-all font-medium'}`} onClick={() => setPageNumber(i)}>
+                <button key={i} class={`w-10 h-10 cursor-pointer flex items-center justify-center rounded-xl ${pageNumber === i ? 'bg-primary text-white shadow-sm shadow-indigo-100 font-bold' : 'text-on-surface-variant hover:bg-surface-container-low transition-all font-medium'}`} onClick={() => setPageNumber(i)}>
                     {i}
                 </button>
             );

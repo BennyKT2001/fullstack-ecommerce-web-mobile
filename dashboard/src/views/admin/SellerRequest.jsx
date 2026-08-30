@@ -51,12 +51,24 @@ const SellerRequest = () => {
                         <table className="w-full text-left border-collapse">
                             <thead>
                                 <tr className="bg-blue-800 text-white uppercase tracking-wider font-bold text-xs">
-                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant/70">No.</th>
-                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant/70">Seller</th>
-                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant/70">Contact Info</th>
-                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant/70">Payment Status</th>
-                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant/70">Account Status</th>
-                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-on-surface-variant/70 text-right">Action</th>
+                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest">
+                                        No.
+                                    </th>
+                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest">
+                                        Seller
+                                    </th>
+                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest">
+                                        Contact Info
+                                    </th>
+                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest">
+                                        Payment Status
+                                    </th>
+                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest">
+                                        Account Status
+                                    </th>
+                                    <th className="px-6 py-4 text-[11px] font-extrabold uppercase tracking-widest text-right">
+                                        Action
+                                    </th>
                                 </tr>
                             </thead>
                             <tbody className="divide-y divide-surface-container-low">

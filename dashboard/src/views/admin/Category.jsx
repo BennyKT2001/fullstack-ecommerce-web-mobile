@@ -42,10 +42,10 @@ const Category = () => {
                             <table className="w-full text-left">
                                 <thead>
                                     <tr className="bg-blue-800 bg-gradient-to-br from-primary to-primary-container text-white">
-                                        <th className="px-6 py-4 text-xs font-black text-on-surface-variant uppercase tracking-widest w-20">No</th>
-                                        <th className="px-6 py-4 text-xs font-black text-on-surface-variant uppercase tracking-widest">IMAGE</th>
-                                        <th className="px-6 py-4 text-xs font-black text-on-surface-variant uppercase tracking-widest">Name</th>
-                                        <th className="px-6 py-4 text-xs font-black text-on-surface-variant uppercase tracking-widest text-right">ACTION</th>
+                                        <th className="px-6 py-4 text-xs font-black uppercase tracking-widest w-20">No</th>
+                                        <th className="px-6 py-4 text-xs font-black uppercase tracking-widest">IMAGE</th>
+                                        <th className="px-6 py-4 text-xs font-black uppercase tracking-widest">Name</th>
+                                        <th className="px-6 py-4 text-xs font-black uppercase tracking-widest text-right">ACTION</th>
                                     </tr>
                                 </thead>
                                 <tbody className="divide-y divide-outline-variant/5">
