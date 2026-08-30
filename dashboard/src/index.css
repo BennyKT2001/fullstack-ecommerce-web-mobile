@@ -1,9 +1,77 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&display=swap");
 @import "tailwindcss";
+
+@theme {
+  /* Primary */
+  --color-primary: #1b2f95;
+  --color-primary-container: #3749ad;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #bbc3ff;
+  --color-primary-fixed: #dee0ff;
+  --color-primary-fixed-dim: #bac3ff;
+  --color-on-primary-fixed: #00105c;
+  --color-on-primary-fixed-variant: #293ca0;
+
+  /* Secondary */
+  --color-secondary: #546067;
+  --color-secondary-container: #d7e4ec;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #5a666d;
+  --color-secondary-fixed: #d7e4ec;
+  --color-secondary-fixed-dim: #bbc8d0;
+  --color-on-secondary-fixed: #111d23;
+  --color-on-secondary-fixed-variant: #3c494f;
+
+  /* Tertiary */
+  --color-tertiary: #632d00;
+  --color-tertiary-container: #863f00;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #ffb78a;
+  --color-tertiary-fixed: #ffdbc7;
+  --color-tertiary-fixed-dim: #ffb689;
+  --color-on-tertiary-fixed: #311300;
+  --color-on-tertiary-fixed-variant: #733500;
+
+  /* Surface */
+  --color-surface: #fbf8ff;
+  --color-surface-bright: #fbf8ff;
+  --color-surface-dim: #dbd9e2;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f2fb;
+  --color-surface-container: #efedf6;
+  --color-surface-container-high: #e9e7f0;
+  --color-surface-container-highest: #e3e1ea;
+  --color-surface-variant: #e3e1ea;
+
+  /* Text */
+  --color-on-surface: #1b1b21;
+  --color-on-surface-variant: #454652;
+  --color-on-background: #1b1b21;
+
+  /* Borders */
+  --color-outline: #767684;
+  --color-outline-variant: #c6c5d4;
+
+  /* Error */
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  /* Inverse */
+  --color-inverse-surface: #303037;
+  --color-inverse-on-surface: #f2eff9;
+  --color-inverse-primary: #bac3ff;
+
+  /* Surface tint */
+  --color-surface-tint: #4355b9;
+}
+
+/* Global styles */
 
 body {
   font-family: "Inter", sans-serif;
   background-color: #fbf8ff;
+  color: #1b1b21;
 }
 
 .font-headline {
@@ -11,5 +79,9 @@ body {
 }
 
 .material-symbols-outlined {
-  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
 }

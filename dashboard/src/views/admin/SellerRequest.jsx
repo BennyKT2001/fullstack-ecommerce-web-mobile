@@ -38,10 +38,10 @@ const SellerRequest = () => {
                         <div className="flex items-center gap-3">
                             <span className="text-xs font-medium text-on-surface-variant">Rows per page:</span>
                             <select value={perPage} onChange={(e) => setPerPage(parseInt(e.target.value))} className="bg-gray-100 border-none rounded-lg text-xs font-bold py-2 pl-3 pr-8 focus:ring-0 cursor-pointer">
-                            <option value="5">5</option>
-                            <option value="10">10</option>
-                            <option value="15">15</option>
-                            <option value="20">20</option>
+                                <option value="5">5</option>
+                                <option value="10">10</option>
+                                <option value="15">15</option>
+                                <option value="20">20</option>
                             </select>
                         </div>
                     </div>
@@ -85,7 +85,7 @@ const SellerRequest = () => {
                                         </div>
                                     </td>
                                     <td className="px-6 py-5 text-right">
-                                        <Link to="" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
+                                        <Link to="/admin/dashboard/seller/details/2" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
                                             <span className="material-symbols-outlined text-blue-800 text-xl">visibility</span>
                                         </Link>
                                     </td>
@@ -115,7 +115,7 @@ const SellerRequest = () => {
                                         </div>
                                     </td>
                                     <td className="px-6 py-5 text-right">
-                                        <Link to="" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
+                                        <Link to="/admin/dashboard/seller/details/2" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
                                             <span className="material-symbols-outlined text-blue-800 text-xl">visibility</span>
                                         </Link>
                                     </td>
@@ -145,7 +145,7 @@ const SellerRequest = () => {
                                         </div>
                                     </td>
                                     <td className="px-6 py-5 text-right">
-                                        <Link to="" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
+                                        <Link to="/admin/dashboard/seller/details/2" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
                                             <span className="material-symbols-outlined text-blue-800 text-xl">visibility</span>
                                         </Link>
                                     </td>
@@ -175,7 +175,7 @@ const SellerRequest = () => {
                                         </div>
                                     </td>
                                     <td className="px-6 py-5 text-right">
-                                        <Link to="" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
+                                        <Link to="/admin/dashboard/seller/details/2" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
                                             <span className="material-symbols-outlined text-blue-800 text-xl">visibility</span>
                                         </Link>
                                     </td>
@@ -205,7 +205,7 @@ const SellerRequest = () => {
                                         </div>
                                     </td>
                                     <td className="px-6 py-5 text-right">
-                                        <Link to="" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
+                                        <Link to="/admin/dashboard/seller/details/2" className="p-2 bg-blue-100/100 text-on-primary-fixed-variant rounded-xl hover:bg-primary-container hover:text-on-primary transition-all">
                                             <span className="material-symbols-outlined text-blue-800 text-xl">visibility</span>
                                         </Link>
                                     </td>
