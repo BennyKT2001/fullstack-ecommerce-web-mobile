@@ -68,7 +68,14 @@ export const allNav = [
         icon: React.createElement(IoMdChatboxes, { size: 20 }),
         role: 'admin',
         path: "/admin/dashboard/chat-support",
-    }
+    },
+    {
+        id: 9,
+        title: "Order Details",
+        icon: React.createElement(FaUserTimes, { size: 20 }),
+        role: 'admin',
+        path: "/admin/dashboard/order/details/:orderId",
+    },
 ]
 
 

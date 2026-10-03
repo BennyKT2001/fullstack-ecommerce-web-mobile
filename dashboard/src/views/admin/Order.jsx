@@ -254,7 +254,7 @@ const Order = () => {
                                 </td>
                                 <td className="px-6 py-5 text-right">
                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
-                                        <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                        <Link to="/admin/dashboard/order/details/1" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <span className="material-symbols-outlined text-lg">visibility</span>
                                         </Link>
                                         {/* <button className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
@@ -264,7 +264,7 @@ const Order = () => {
                                 </td>
                                 <td className="px-6 py-5 text-left">
                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
-                                        <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                        <Link to="/admin/dashboard/order/details/1" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
                                     </div>
@@ -301,8 +301,8 @@ const Order = () => {
                                 </td>
                                 <td className="px-6 py-5 text-right">
                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
-                                        <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
-                                            <span className="material-symbols-outlined text-lg">visibility</span>
+                                        <Link to="/admin/dashboard/order/details/1" className="p-2 text-on-surface-variant hover:text-primary rounded-lg transition-all">
+                                            <p className="text-sm font-semibold">View Details</p>
                                         </Link>
                                         {/* <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <span className="material-symbols-outlined text-lg">more_vert</span>
@@ -311,7 +311,7 @@ const Order = () => {
                                 </td>
                                 <td className="px-6 py-5 text-left">
                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
-                                        <Link to="" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                        <Link to="/admin/dashboard/order/details/1" className="p-2 items-center text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <TbArrowsLeftDown className="text-3xl items-center text-gray-600 hover:text-primary transition-colors" />
                                         </Link>
                                     </div>
@@ -348,7 +348,7 @@ const Order = () => {
                                 </td>
                                 <td className="px-6 py-5 text-right">
                                     <div className="flex items-center justify-center gap-2 opacity-100 transition-opacity">
-                                        <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
+                                        <Link to="/admin/dashboard/order/details/1" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">
                                             <span className="material-symbols-outlined text-lg">visibility</span>
                                         </Link>
                                         {/* <Link to="" className="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-lg transition-all">

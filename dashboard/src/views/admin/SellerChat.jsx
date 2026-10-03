@@ -40,7 +40,7 @@ const SellerChat = () => {
               </div>
 
               {/* Mobile close button */}
-              <button
+              {/* <button
                 type="button"
                 onClick={() => setShow(false)}
                 className="md:hidden flex items-center gap-1.5 font-body text-sm text-on-surface-variant hover:text-primary transition-colors"
@@ -48,7 +48,7 @@ const SellerChat = () => {
               >
                 <AiFillCloseCircle className="text-lg" />
                 <span>Close</span>
-              </button>
+              </button> */}
             </div>
 
             {/* Conversations List */}

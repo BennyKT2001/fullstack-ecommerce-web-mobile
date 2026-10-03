@@ -9,6 +9,7 @@ const DeactivateSeller = lazy(() => import('../../views/admin/DeactivateSeller')
 const SellerRequest = lazy(() => import('../../views/admin/SellerRequest'))
 const SellerDetails = lazy(() => import('../../views/admin/SellerDetails'))
 const SellerChat = lazy(() => import('../../views/admin/SellerChat'))
+const OrderDetails = lazy(() => import('../../views/admin/OrderDetails'))
 
 export const adminRoutes = [
     {
@@ -55,5 +56,10 @@ export const adminRoutes = [
         path: 'admin/dashboard/chat-support',
         element: React.createElement(SellerChat),
         role: 'admin' //! This is for role-based access control, only admin can access this route.
-    }
+    },
+    {
+        path: 'admin/dashboard/order/details/:orderId',
+        element: React.createElement(OrderDetails),
+        role: 'admin' //! This is for role-based access control, only admin can access this route.
+    },
 ]
