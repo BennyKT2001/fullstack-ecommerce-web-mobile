@@ -65,7 +65,7 @@ const OrderDetails = () => {
                     TOP NAVIGATION / HEADER
                 ====================================================== */}
 
-                <div className="px-4 py-6 sm:px-6 lg:px-8 lg:pt-8">
+                <div className="px-2 py-6 sm:px-6 lg:px-8 lg:pt-8">
 
                     {/* Breadcrumb & Back Link */}
                     <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
@@ -157,7 +157,7 @@ const OrderDetails = () => {
                                 type="button"
                                 onClick={handleUpdateStatus}
                                 disabled={isUpdating}
-                                className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-primary to-primary-container px-4 py-2.5 text-xs font-bold text-on-primary shadow-sm transition-all hover:opacity-95 active:scale-95 disabled:cursor-not-allowed disabled:opacity-60"
+                                className="inline-flex items-center gap-2 rounded-lg bg-gradient-to-r from-primary to-primary-container px-4 py-2.5 text-xs font-bold text-on-primary shadow-sm transition-all hover:opacity-95 active:scale-95 disabled:cursor-not-allowed disabled:opacity-60 cursor-pointer"
                             >
                                 <span className="material-symbols-outlined text-sm">
                                     sync
@@ -174,7 +174,7 @@ const OrderDetails = () => {
                             <button
                                 type="button"
                                 onClick={() => window.print()}
-                                className="inline-flex items-center gap-2 rounded-lg bg-surface-container-highest px-4 py-2.5 text-xs font-bold text-on-surface shadow-sm transition-colors hover:bg-surface-container-high"
+                                className="inline-flex items-center gap-2 rounded-lg bg-surface-container-highest px-4 py-2.5 text-xs font-bold text-on-surface shadow-sm transition-colors hover:bg-surface-container-high cursor-pointer active:scale-95"
                             >
                                 <span className="material-symbols-outlined text-sm">
                                     print
@@ -317,10 +317,10 @@ const OrderDetails = () => {
                         <div className="group flex flex-col justify-between rounded-xl bg-surface-container-lowest p-5 shadow-sm transition-shadow hover:shadow-md">
                             <div className="flex items-center justify-between">
                                 <span className="text-xs font-semibold uppercase tracking-wider text-on-surface-variant">
-                                    Payment Method
+                                    Payment Status
                                 </span>
 
-                                <span className="rounded-full bg-secondary-fixed px-2.5 py-0.5 text-xs font-bold text-on-secondary-fixed-variant">
+                                <span className="rounded-full bg-green-600 px-2.5 py-0.5 text-xs font-bold text-white shadow-sm">
                                     Paid
                                 </span>
                             </div>

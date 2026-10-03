@@ -8,11 +8,15 @@ import { FaUserTimes } from "react-icons/fa";
 import { FaUserLock } from "react-icons/fa";
 import { BiSolidUserVoice } from "react-icons/bi";
 import { IoMdChatboxes } from "react-icons/io";
-
-
+import { GiMoneyStack } from "react-icons/gi";
+import { MdProductionQuantityLimits } from "react-icons/md";
+import { FaArrowTrendDown } from "react-icons/fa6";
+import { MdOutlineAddShoppingCart } from "react-icons/md";
+import { ImCart } from "react-icons/im";
 
 
 export const allNav = [
+    //! Below are the navigation links for the admin dashboard. These links will be visible to the admin only. The admin will not have access to the seller dashboard links.
     {
         id: 1,
         title: "Dashboard",
@@ -76,6 +80,71 @@ export const allNav = [
         role: 'admin',
         path: "/admin/dashboard/order/details/:orderId",
     },
+
+    //! Below are the navigation links for the seller dashboard. These links will be visible to the seller only. The seller will not have access to the admin dashboard links.
+    {
+        id: 10,
+        title: "Dashboard",
+        icon: React.createElement(RxDashboard, { size: 20 }),
+        role: 'seller',
+        path: "/seller/dashboard",
+    },
+    {
+        id: 11,
+        title: "Add Product",
+        icon: React.createElement(MdOutlineAddShoppingCart, { size: 20 }),
+        role: 'seller',
+        path: "/seller/dashboard/add-product",
+    },
+    {
+        id: 12,
+        title: "All Products",
+        icon: React.createElement(ImCart, { size: 20 }),
+        role: 'seller',
+        path: "/seller/dashboard/all-products",
+    },
+    {
+        id: 13,
+        title: "Discount Product",
+        icon: React.createElement(FaArrowTrendDown, { size: 20 }),
+        role: 'seller',
+        path: "/seller/dashboard/discount-product",
+    },
+    {
+        id: 14,
+        title: "Orders",
+        icon: React.createElement(MdProductionQuantityLimits, { size: 20 }),
+        role: 'seller',
+        path: "/seller/dashboard/orders",
+    },
+    {
+        id: 15,
+        title: "Order Details",
+        icon: React.createElement(MdProductionQuantityLimits, { size: 20 }),
+        role: 'seller',
+        path: "/seller/dashboard/order/details/:orderId",
+    },
+    {
+        id: 16,
+        title: "Payments",
+        icon: React.createElement(GiMoneyStack, { size: 20 }),
+        role: 'seller',
+        path: "/seller/dashboard/payments",
+    },
+    {
+        id: 17,
+        title: "Chat-Customer",
+        icon: React.createElement(IoMdChatboxes, { size: 20 }),
+        role: 'seller',
+        path: "/seller/dashboard/customer-chat",
+    },
+    {
+        id: 18,
+        title: "Chat-Support",
+        icon: React.createElement(IoMdChatboxes, { size: 20 }),
+        role: 'seller',
+        path: "/seller/dashboard/chat-support",
+    }
 ]
 
 

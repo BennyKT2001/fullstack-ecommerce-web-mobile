@@ -11,7 +11,7 @@ const Sidebar = ({ showSidebar, setShowSidebar }) => {
     const [allNav, setAllNav] = useState([])
 
     useEffect(() => {
-        const navLinks = getNav('admin')
+        const navLinks = getNav('seller') //! This provides a role-based access control for the navigation links.
         setAllNav(navLinks)
     }, [])
 
